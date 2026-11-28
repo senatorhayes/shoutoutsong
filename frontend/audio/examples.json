@@ -1,20 +1,20 @@
 [
  {
+  "name": "Mia",
+  "label": "Christmas",
+  "audio": "/audio/mia-christmas-song.mp3",
+  "url": "/mia-christmas-song"
+ },
+ {
+  "name": "Tyler",
+  "label": "Country Christmas Roast",
+  "audio": "/audio/tyler-country-christmas-roast-song.mp3",
+  "url": "/tyler-country-christmas-roast-song"
+ },
+ {
   "name": "Hudson",
   "label": "Christmas",
   "audio": "/audio/hudson-christmas-song.mp3",
   "url": "/hudson-christmas-song"
- },
- {
-  "name": "James",
-  "label": "Christmas",
-  "audio": "/audio/james-christmas-song.mp3",
-  "url": "/james-christmas-song"
- },
- {
-  "name": "Ashley",
-  "label": "Metal Roast",
-  "audio": "/audio/ashley-metal-roast-song.mp3",
-  "url": "/ashley-metal-roast-song"
  }
 ]

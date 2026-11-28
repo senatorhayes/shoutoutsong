@@ -319,5 +319,31 @@
     "request_id": "82c273aac2ef43b1b50617551a2786ce"
    }
   }
+ },
+ {
+  "slug": "mia-christmas-song",
+  "name": "Mia",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/mia-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nMia woke up, it\u2019s Christmas Day,  \nSnowflakes twirling, all the way!  \nShe grabbed her hat and her giant boots,  \nOff to find some jolly loot!  \n\nChorus:  \nOh, Merry Mia, let\u2019s dash and play,  \nSpreading cheer in a snowy ballet!  \nMia\u2019s laughter, bright as the sun,  \nJoin in the fun, we\u2019re on the run!  \n\nVerse 2:  \nShe saw a squirrel with a shiny bell,  \n\u201cHello, little friend! Do you want to tell  \nMe where the giggly snowmen stand,  \nWith carrot noses, so big and grand?\u201d  \n\nChorus:  \nOh, Merry Mia, let\u2019s dash and play,  \nSpreading cheer in a snowy ballet!  \nMia\u2019s laughter, bright as the sun,  \nJoin in the fun, we\u2019re on the run!",
+  "task_id": "174527476924417",
+  "date": "2026-11-28",
+  "caption": "This one's for every Mia who loves Christmas \ud83c\udfb6\n\nImagine your kid hearing THEIR name in a song. Make one in about a minute, link in bio.\n\nFree preview, ready in about a minute.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #miasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "6df72d7bdb174b908765d1f7a9893e56",
+    "scheduled_date": "2026-11-28T22:37:00+00:00",
+    "request_id": "266bbb37dd13412c9222ca481b25170f"
+   }
+  }
  }
 ]

@@ -101,5 +101,39 @@
     "request_id": "a15a5274087649e2a5a2e479f69bb9e7"
    }
   }
+ },
+ {
+  "slug": "tyler-country-christmas-roast-song",
+  "kind": "adult",
+  "name": "Tyler",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Country Christmas Roast",
+  "line": "who 'forgot' about the Secret Santa",
+  "genre": "country",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/tyler-country-christmas-roast-song.mp3",
+  "lyrics": "Intro:\nWell, it's Christmastime again, and you know what that means\u2026\n\nVerse 1:\nThere's jingle bells and tinsel, and Tyler's \"Ho, ho, ho,\"  \nBut there's only one little snag, ol' Ty forgot his gift, oh no!  \nYou see, Tyler signed up for Secret Santa, with a twinkle in his eye,  \nBut when the time came to exchange, he said, \"Oops, slipped my mind, oh my!\"  \n\nChorus:\nHey Tyler, you're the king of forgettin', it's true,  \nSaid you'd bring a present, but you brought stale beef stew,  \nTyler, you make us all laugh, you bet,  \nBut next year, man, maybe try not to forget!  \n\nVerse 2:\nNow Tyler's the guy who can't find his own boots,  \nWalks around the office in his ol' worn-out suits,  \nHe says he\u2019ll cut back on coffee, don't worry, he swears,  \nThen he's found in the break room, double-fistin' K-cups like he just don't care!  \n\nChorus:\nHey Tyler, you're the king of forgettin', it's true,  \nSaid you'd bring a present, but you brought stale beef stew,  \nTyler, you make us all laugh, you bet,  \nBut next year, man, maybe try not to forget!  \n\nBridge:\nOh, Tyler, we mean this all in fun,  \nYou're the best darn co-worker, you know, number one,  \n\nFinal Chorus:\nHey Tyler, you're the king of forgettin', it's true,  \nSaid you'd bring a present, but you brought stale beef stew,  \nTyler, you make us all laugh, you bet,  \nBut next year, man, maybe try not to forget!  \n\nOutro:\nWell, here's to you, Tyler, Merry Christmas, my friend!",
+  "task_id": "174527659376642",
+  "date": "2026-11-28",
+  "caption": "A country Christmas song for every Tyler who 'forgot' about the Secret Santa \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #countrymusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "d1bc62ea7dac48bc85275522158a524c",
+    "scheduled_date": "2026-11-29T01:37:00+00:00",
+    "request_id": "373e5f784cc447aa8d691fec245e4ba4"
+   }
+  }
  }
 ]
