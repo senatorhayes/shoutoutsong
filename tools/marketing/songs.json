@@ -345,5 +345,31 @@
     "request_id": "266bbb37dd13412c9222ca481b25170f"
    }
   }
+ },
+ {
+  "slug": "mia-mermaid-song",
+  "name": "Mia",
+  "love": "mermaids",
+  "label": "Mermaid",
+  "page": "mermaid-song-for-kids",
+  "audio": "/audio/mia-mermaid-song.mp3",
+  "lyrics": "Verse 1:  \nDown by the sea, where the waves go splish,  \nMia finds treasures, oh, what a wish!  \nWith a sparkly shell and a fish that sings,  \nShe twirls in the water, oh, how joy it brings!  \n\nChorus:  \nMia, Mia, splish-splash play,  \nMermaid giggles brighten the day!  \nMia, Mia, swim and sway,  \nJoin the fun, hip-hip-hooray!  \n\nVerse 2:  \nBubbles are popping, like magic balloons,  \nDancing with dolphins, they hum jazzy tunes.  \nA pirate parrot flies overhead,  \nMia waves a fin, \"Come join the spread!\"  \n\nChorus:  \nMia, Mia, splish-splash play,  \nMermaid giggles brighten the day!  \nMia, Mia, swim and sway,  \nJoin the fun, hip-hip-hooray!",
+  "task_id": "174711371923457",
+  "date": "2026-11-29",
+  "caption": "POV: your kid hears their own name in a song about mermaids \ud83c\udfb5\n\nToday's star: Mia. Want one starring your little one? Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #mermaid #mermaidsong #miasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "5a2695c598dc4250a041813b20711471",
+    "scheduled_date": "2026-11-29T22:37:00+00:00",
+    "request_id": "cfe4f82bb1104396900e912758eda134"
+   }
+  }
  }
 ]

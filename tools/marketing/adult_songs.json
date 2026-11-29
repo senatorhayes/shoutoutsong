@@ -135,5 +135,39 @@
     "request_id": "373e5f784cc447aa8d691fec245e4ba4"
    }
   }
+ },
+ {
+  "slug": "emily-pop-birthday-song",
+  "kind": "adult",
+  "name": "Emily",
+  "occasion": "birthday",
+  "occasion_key": "birthday",
+  "label": "Birthday",
+  "badge": "Pop Birthday Song",
+  "line": "who wants a party bigger than last year's",
+  "genre": "pop",
+  "vibe": "fun",
+  "relationship": "friend",
+  "page": "personalized-birthday-song",
+  "cta": "Make a birthday song for anyone",
+  "audio": "/audio/emily-pop-birthday-song.mp3",
+  "lyrics": "Intro:  \nHey now, birthday girl!\n\nVerse 1:  \nEmily wants a party, bigger than last year,  \nShe says the neighbors will cheer, maybe shed a tear.  \nLast time there was karaoke, a pyrotechnic show,  \nThis year she's booking DJs, making champagne flow!\n\nChorus:  \nEmily, Emily, not just a party queen,  \nDancing like a diva, in every scene.  \nEmily, Emily, the night\u2019s gonna shine,  \nFor Emily, it\u2019s party time!\n\nVerse 2:  \nLast year she rode a llama through the backyard,  \nWore a neon jumpsuit and leaped from a yard.  \nThis year she's got a bounce house, a disco ball,  \nEmily's types \u201cextra,\u201d she's ready for it all!\n\nChorus:  \nEmily, Emily, not just a party queen,  \nDancing like a diva, in every scene.  \nEmily, Emily, your smile's gonna gleam,  \nFor Emily, it's birthday dream!\n\nBridge:  \nConfetti's in the air, the crowd's begging for more,  \nEmily's got the moves that steal the dance floor.\n\nFinal Chorus:  \nEmily, Emily, not just a party queen,  \nDancing like a diva, ruling every scene.  \nEmily, Emily, the night\u2019s gonna shine,  \nFor Emily, it\u2019s party time!  \nOh Emily, it\u2019s your time!",
+  "task_id": "174711531175937",
+  "date": "2026-11-29",
+  "caption": "Happy birthday, Emily! \ud83c\udf82 A pop birthday song they'll never forget\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #birthday #birthdaysong #happybirthday #birthdaygift #popmusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "0aa978f950fe4b06805107346828ad31",
+    "scheduled_date": "2026-11-30T01:37:00+00:00",
+    "request_id": "a03fd5b761a44454be7b868ffc5b9d0c"
+   }
+  }
  }
 ]
