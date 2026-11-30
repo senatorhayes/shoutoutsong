@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parents[2]
 FRONT = ROOT / "frontend"
 SITE = "https://shoutoutsong.com"
 
-PLAUSIBLE = """  <script async src="https://plausible.io/js/pa-Lr_14gVhbTd58se5r3yzQ.js"></script>
-  <script>window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};plausible.init()</script>"""
+PLAUSIBLE = """  <script defer src="https://cloud.umami.is/script.js" data-website-id="7f7adfc2-db94-4b06-a818-d8c3f7cbd666"></script>
+  <script>window.plausible=function(n,o){var t=0;(function s(){if(window.umami){umami.track(n,o&&o.props)}else if(t++<20){setTimeout(s,300)}})()};</script>"""
 
 FOOT = """  <footer class="foot">
     <nav>
