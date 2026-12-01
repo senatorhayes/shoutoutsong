@@ -169,5 +169,40 @@
     "request_id": "a03fd5b761a44454be7b868ffc5b9d0c"
    }
   }
+ },
+ {
+  "slug": "andy-metal-christmas-roast-song",
+  "kind": "adult",
+  "name": "Andy",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Metal Christmas Roast",
+  "line": "who re-gifts the same candle every year",
+  "genre": "metal",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/andy-metal-christmas-roast-song.mp3",
+  "lyrics": "Intro:\nDeck the halls with Andy's shenanigans!  \n  \nVerse 1:  \nIn the cubicle jungle where paperclips reign,  \nHere comes Andy, our gift exchange bane.  \nEvery Christmas morning, we already know,  \nIt's the same ol' candle in its tired glow.  \nOh, Andy, king of re-gifting pride,  \nYour holiday spirit we can't let slide!  \n  \nChorus:  \nAndy, oh Andy, metal mischief on high,  \nYour candle's a legend, it never will die.  \nIn the land of headbangers and holiday cheer,  \nAndy, your antics are painfully clear!  \n  \nVerse 2:  \nFriday potlucks you devour with glee,  \nBut your secret recipe\u2019s... stealthily free.  \nLunchroom phantom with a Tupperware plan,  \nEvery office fridge fears your culinary scan!  \nOh, Andy, with your devilish charm,  \nTurn an empty fridge into holiday harm!  \n  \nChorus:  \nAndy, oh Andy, metal mischief on high,  \nYour candle's a legend, it never will die.  \nIn the land of headbangers and holiday cheer,  \nAndy, your antics are painfully clear!  \n  \nBridge:  \nNext Christmas, Andy, we\u2019re ready to fight,  \nWrap that candle with armor\u2014make it burn right!  \n  \nFinal Chorus:  \nAndy, oh Andy, metal mischief on high,  \nYour candle's a legend, it never will die.  \nFrom the headbang of angels, our laughter we\u2019ll steer,  \nAndy, your quirks make Christmas sincere!",
+  "task_id": "174942557831169",
+  "date": "2026-12-01",
+  "caption": "Tag the coworker who re-gifts the same candle every year \ud83c\udf84\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #metal",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "e460a8bdbd2242bbb4393db341d9ceb9",
+    "total_platforms": 4,
+    "job_id": "a797826a9ae4488794969ba901f85d66"
+   }
+  }
  }
 ]

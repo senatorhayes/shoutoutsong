@@ -1,20 +1,20 @@
 [
  {
+  "name": "Isabella",
+  "label": "Christmas",
+  "audio": "/audio/isabella-christmas-song.mp3",
+  "url": "/isabella-christmas-song"
+ },
+ {
+  "name": "Andy",
+  "label": "Metal Christmas Roast",
+  "audio": "/audio/andy-metal-christmas-roast-song.mp3",
+  "url": "/andy-metal-christmas-roast-song"
+ },
+ {
   "name": "Mia",
   "label": "Mermaid",
   "audio": "/audio/mia-mermaid-song.mp3",
   "url": "/mia-mermaid-song"
- },
- {
-  "name": "Emily",
-  "label": "Pop Birthday Song",
-  "audio": "/audio/emily-pop-birthday-song.mp3",
-  "url": "/emily-pop-birthday-song"
- },
- {
-  "name": "Mia",
-  "label": "Christmas",
-  "audio": "/audio/mia-christmas-song.mp3",
-  "url": "/mia-christmas-song"
  }
 ]

@@ -371,5 +371,31 @@
     "request_id": "cfe4f82bb1104396900e912758eda134"
    }
   }
+ },
+ {
+  "slug": "isabella-christmas-song",
+  "name": "Isabella",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/isabella-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nOne little Christmas tree, shining bright,  \nTwo twinkling stars up high in the night.  \nThree jingle bells go ring-a-ling,  \nOh, what joy the holiday brings!  \n\nChorus:  \nIsabella, dance and play,  \nCounting Christmas cheer today!  \nSnowflakes twirl, come join the fun,  \nIsabella, you're our number one!  \n\nVerse 2:  \nFour gingerbread men, all in a line,  \nFive candy canes, oh they look so fine!  \nSix joyful voices sing out loud,  \nLet\u2019s spread the love and be so proud!  \n\nChorus:  \nIsabella, dance and play,  \nCounting Christmas cheer today!  \nSnowflakes twirl, come join the fun,  \nIsabella, you're our number one!",
+  "task_id": "174942373085185",
+  "date": "2026-12-01",
+  "caption": "Know a little Isabella? Tag their mom or dad \ud83d\udc47\n\nWe made a Christmas song just for them. Make one with your kid's name at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #isabellasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "0ecdaa4ad25b452ca4749cc80b376e19",
+    "scheduled_date": "2026-12-01T22:37:00+00:00",
+    "request_id": "b5b98b93e93145a29787ede3e5aee540"
+   }
+  }
  }
 ]
