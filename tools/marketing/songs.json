@@ -397,5 +397,31 @@
     "request_id": "b5b98b93e93145a29787ede3e5aee540"
    }
   }
+ },
+ {
+  "slug": "lucas-christmas-song",
+  "name": "Lucas",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/lucas-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nSnowflakes dancing in the air,  \nLook, there\u2019s Lucas with his hat to wear!  \nBuilding snowmen, tall and round,  \nWatch them wobble, fall right down!\n\nChorus:  \nHey, hey, it's Lucas time!  \nSinging jingle bells, oh so fine!  \nHey, hey, it's Lucas cheer!  \nSpreading joy throughout the year!\n\nVerse 2:  \nCookies baking, oh what fun,  \nSprinkling sugar, one by one!  \nLights are twinkling, bright and bold,  \nLucas giggles, warm from the cold!\n\nChorus:  \nHey, hey, it's Lucas time!  \nSinging jingle bells, oh so fine!  \nHey, hey, it's Lucas cheer!  \nSpreading joy throughout the year!",
+  "task_id": "175183361015809",
+  "date": "2026-12-02",
+  "caption": "Christmas song for Lucas \ud83c\udfb6\n\nEvery kid deserves a song all about them. Type your kid's name and what they love, and hear it free. Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #lucassong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "2169a374e4234c2abc017bd0c5503fc7",
+    "scheduled_date": "2026-12-02T22:37:00+00:00",
+    "request_id": "ff0b74f8cb0444c49adc1266fd933bc6"
+   }
+  }
  }
 ]

@@ -1,20 +1,20 @@
 [
  {
+  "name": "Lucas",
+  "label": "Christmas",
+  "audio": "/audio/lucas-christmas-song.mp3",
+  "url": "/lucas-christmas-song"
+ },
+ {
+  "name": "Lisa",
+  "label": "Country Roast",
+  "audio": "/audio/lisa-country-roast-song.mp3",
+  "url": "/lisa-country-roast-song"
+ },
+ {
   "name": "Isabella",
   "label": "Christmas",
   "audio": "/audio/isabella-christmas-song.mp3",
   "url": "/isabella-christmas-song"
- },
- {
-  "name": "Andy",
-  "label": "Metal Christmas Roast",
-  "audio": "/audio/andy-metal-christmas-roast-song.mp3",
-  "url": "/andy-metal-christmas-roast-song"
- },
- {
-  "name": "Mia",
-  "label": "Mermaid",
-  "audio": "/audio/mia-mermaid-song.mp3",
-  "url": "/mia-mermaid-song"
  }
 ]

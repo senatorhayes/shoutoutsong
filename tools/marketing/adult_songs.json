@@ -204,5 +204,39 @@
     "job_id": "a797826a9ae4488794969ba901f85d66"
    }
   }
+ },
+ {
+  "slug": "lisa-country-roast-song",
+  "kind": "adult",
+  "name": "Lisa",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Country Roast",
+  "line": "who brings a salad to a BBQ",
+  "genre": "country",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/lisa-country-roast-song.mp3",
+  "lyrics": "Intro:  \nLisa's here with stories untold,  \nAnd a salad that's three days old.\n\nVerse 1:  \nOh, Lisa rolls up in her pickup, big as your first love,  \nCarrying that bowl of lettuce, like it\u2019s the prize of the club.  \nShe's the queen of cornbread, but tonight she brought kale,  \nOnce you get that girl talking, she'll spin more than a yarn or a tale.\n\nChorus:  \nOh Lisa, Lisa, with your famous dish,  \nLet\u2019s be honest, we're really here for your southern wit.  \nCan't grill a burger without you in sight,  \nBut we'll pass on the veggies and dig into the night.\n\nVerse 2:  \nLisa\u2019s just like her salad, she's crunchy to the core,  \nAlways got advice, whether you'd like to hear more.  \nShe can make a mean cocktail but can\u2019t tune a guitar,  \nIf she\u2019s dancing to country, you best stand back far.\n\nChorus:  \nOh Lisa, Lisa, with your trusty bowl,  \nKeeping us on our toes and our evenings whole.  \nBringing veggies to a meat-off, that\u2019s your kind of fight,  \nWe\u2019ll keep roasting you till the morning light.\n\nBridge:  \nLisa\u2019s charm is sweeter than a southern pie,  \nBut don't ask her for secrets, you'll hear her whole life's sky-high.\n\nFinal Chorus:  \nOh Lisa, Lisa, you're a friend through and through,  \nEven when your salads start to wilt, but never you.  \nSo here's to our nights filled with laughter and light,  \nWe'll toast with your greens, and live out country nights.",
+  "task_id": "175183575056385",
+  "date": "2026-12-02",
+  "caption": "A country roast for every Lisa who brings a salad to a BBQ \ud83c\udfa4\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #countrymusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "0d4ef00c01824df8854d25db97d934ae",
+    "scheduled_date": "2026-12-03T01:37:00+00:00",
+    "request_id": "18f4aabe6cd34e5082f6871c2917bcec"
+   }
+  }
  }
 ]
