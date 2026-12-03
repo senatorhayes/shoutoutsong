@@ -238,5 +238,39 @@
     "request_id": "18f4aabe6cd34e5082f6871c2917bcec"
    }
   }
+ },
+ {
+  "slug": "zach-gospel-christmas-roast-song",
+  "kind": "adult",
+  "name": "Zach",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Gospel Christmas Roast",
+  "line": "who eats all the cookies meant for Santa",
+  "genre": "gospel",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/zach-gospel-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nZachariah, with the choir, lift your voice up higher!  \n\nVerse 1:  \nWell, Zach's got a habit, it\u2019s known far and wide,  \nWhen there's cookies for Santa, he just can't abide.  \nWith a belly full of sweets, he whispers a prayer,  \n\"Sorry, St. Nick, but that plate's lookin' bare!\"  \n\nChorus:  \nOh, Zach, Zach, eatin' all the snacks!  \nChristmas comes 'round, and Santa feels the lack.  \nZach, Zach, munchin' in the night,  \nSanta\u2019s sleigh's delayed 'cause Zach had a bite!  \n\nVerse 2:  \nIn the office we know, Zach's always first to dash,  \nWhenever there's a smell of baked cookies or cash.  \nTinsel wrapped 'round, but he can\u2019t be found,  \nHe's off with a gingerbread, making that sound!  \n\nChorus:  \nOh, Zach, Zach, eatin' all the snacks!  \nChristmas comes 'round, and Santa feels the lack.  \nZach, Zach, feastin' with delight,  \nSanta\u2019s list is long, 'cause Zach took a bite!  \n\nBridge:  \nHe's got a heavenly voice but a mischievous grin,  \nWhere Christmas cookies end, that's where Zach begins!  \n\nFinal Chorus:  \nOh, Zach, Zach, bout those cookies, let's talk,  \nSanta's belly's rumblin', and he\u2019s out for a walk.  \nZach, Zach, you\u2019ve been a funny delight,  \nMerry Christmas, my friend, go and take that last bite!",
+  "task_id": "175395483680769",
+  "date": "2026-12-03",
+  "caption": "A gospel Christmas song for every Zach who eats all the cookies meant for Santa \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #gospel",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "43ee55aa46c641b5b104cbe7705d9b51",
+    "scheduled_date": "2026-12-04T01:37:00+00:00",
+    "request_id": "e92956e6d7c34eaf9f275f97d87a585e"
+   }
+  }
  }
 ]

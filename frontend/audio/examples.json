@@ -1,20 +1,20 @@
 [
  {
+  "name": "Ava",
+  "label": "Space",
+  "audio": "/audio/ava-space-song.mp3",
+  "url": "/ava-space-song"
+ },
+ {
+  "name": "Zach",
+  "label": "Gospel Christmas Roast",
+  "audio": "/audio/zach-gospel-christmas-roast-song.mp3",
+  "url": "/zach-gospel-christmas-roast-song"
+ },
+ {
   "name": "Lucas",
   "label": "Christmas",
   "audio": "/audio/lucas-christmas-song.mp3",
   "url": "/lucas-christmas-song"
- },
- {
-  "name": "Lisa",
-  "label": "Country Roast",
-  "audio": "/audio/lisa-country-roast-song.mp3",
-  "url": "/lisa-country-roast-song"
- },
- {
-  "name": "Isabella",
-  "label": "Christmas",
-  "audio": "/audio/isabella-christmas-song.mp3",
-  "url": "/isabella-christmas-song"
  }
 ]

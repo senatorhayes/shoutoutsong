@@ -423,5 +423,31 @@
     "request_id": "ff0b74f8cb0444c49adc1266fd933bc6"
    }
   }
+ },
+ {
+  "slug": "ava-space-song",
+  "name": "Ava",
+  "love": "outer space and rockets",
+  "label": "Space",
+  "page": "space-song-for-kids",
+  "audio": "/audio/ava-space-song.mp3",
+  "lyrics": "Verse 1:  \nAva\u2019s got a rocket, shiny and bright,  \nZooming up to space, what a wonderful sight!  \nPast the twinkling stars, through the moonlit glow,  \n\u201cRocket ship, are you ready?\u201d \u201cYes, let\u2019s go!\u201d\n\nChorus:  \nAva, Ava, flying high,  \nWhoosh went the rocket, waving bye-bye!  \nAva, Ava, in the sky,  \nZooming through space with a happy sigh!\n\nVerse 2:  \nAva sees a comet, hear it go \u201cZing!\u201d  \nDancing with the planets, what fun they bring!  \n\u201cLet\u2019s catch a shooting star, oh what a treat!\u201d  \n\u201cCount with me, my friends, let\u2019s make it sweet!\u201d\n\nChorus:  \nAva, Ava, flying high,  \nWhoosh went the rocket, waving bye-bye!  \nAva, Ava, in the sky,  \nZooming through space with a happy sigh!",
+  "task_id": "175395326459905",
+  "date": "2026-12-03",
+  "caption": "Name + what they love = their very own song \ud83c\udfa4\n\nToday: Ava and outer space and rockets. Your turn: free preview at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #space #rockets #avasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "cb3e8fe3bd1a4195896ee792a5cf837e",
+    "scheduled_date": "2026-12-03T22:37:00+00:00",
+    "request_id": "7f407311d2264069bee0afd320be211c"
+   }
+  }
  }
 ]
