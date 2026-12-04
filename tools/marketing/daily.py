@@ -283,6 +283,7 @@ def post_video(song, video_path, caption, title, description, made_for_kids=None
         print("Posting skipped: UPLOAD_POST_API_KEY / UPLOAD_POST_USER not set")
         return None
     platforms = [p.strip() for p in os.getenv("PLATFORMS", "tiktok,instagram,youtube,facebook").split(",") if p.strip()]
+    platforms = [p for p in platforms if p not in config.PAUSED_PLATFORMS]
     # Instagram uses the generic description as its caption (links there are not clickable),
     # so the generic fields get the social caption; YouTube/Facebook get the version with the link.
     data = [("user", user), ("title", caption), ("description", caption),
