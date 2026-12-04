@@ -449,5 +449,29 @@
     "request_id": "7f407311d2264069bee0afd320be211c"
    }
   }
+ },
+ {
+  "slug": "elijah-christmas-song",
+  "name": "Elijah",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/elijah-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nElijah wakes up, it\u2019s Christmas cheer,  \nWith twinkling lights that dance so near.  \nA gingerbread house, all frosted sweet,  \nSnowflakes are twirling, oh what a treat!\n\nChorus:  \nOh, Elijah, oh, higgly-piggly yay!  \nSinging jingle-woos, let's shout hooray!  \nElijah, oh, wibbly-wobbly cheer,  \nChristmas every day, let's spread the joy here!\n\nVerse 2:  \nElijah sees reindeer, prancing about,  \nThey\u2019re playing hopscotch with snowflakes, no doubt!  \nA snowman with glasses, oh what a sight,  \nWaving his stick arms, \"Merry Christmas night!\"\n\nChorus:  \nOh, Elijah, oh, higgly-piggly yay!  \nSinging jingle-woos, let's shout hooray!  \nElijah, oh, wibbly-wobbly cheer,  \nChristmas every day, let's spread the joy here!",
+  "task_id": "175618540961793",
+  "date": "2026-12-04",
+  "caption": "This one's for every Elijah who loves Christmas \ud83c\udfb6\n\nImagine your kid hearing THEIR name in a song. Make one in about a minute, link in bio.\n\nFree preview, ready in about a minute.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #elijahsong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "201332e0be0b4203a5d7bc087b111322",
+    "scheduled_date": "2026-12-04T22:37:00+00:00",
+    "request_id": "afb16cb4e34e40c6a79673a5c35a45bb"
+   }
+  }
  }
 ]

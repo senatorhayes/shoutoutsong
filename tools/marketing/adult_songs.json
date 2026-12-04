@@ -272,5 +272,37 @@
     "request_id": "e92956e6d7c34eaf9f275f97d87a585e"
    }
   }
+ },
+ {
+  "slug": "kayla-disco-birthday-song",
+  "kind": "adult",
+  "name": "Kayla",
+  "occasion": "birthday",
+  "occasion_key": "birthday",
+  "label": "Birthday",
+  "badge": "Disco Birthday Song",
+  "line": "who swears this is the year",
+  "genre": "disco",
+  "vibe": "fun",
+  "relationship": "friend",
+  "page": "personalized-birthday-song",
+  "cta": "Make a birthday song for anyone",
+  "audio": "/audio/kayla-disco-birthday-song.mp3",
+  "lyrics": "Intro:  \nKayla, Kayla, it\u2019s your birthday, let\u2019s dance the night away!\n\nVerse 1:  \nKayla swears this is her year,  \nNew Year's resolutions right from thin air.  \nFrom quitting chips to learning guitar,  \nBy March you're back to where you are!  \nHey Kayla, would you like a drink?  \nTo toast to plans you'll never ink!\n\nChorus:  \nOh Kayla, sweet Kayla, shining light in this disco dome,  \nWhen you hit the floor, it's more than glitter, it's like you're home.  \nKayla, sweet Kayla, come on and groove tonight,  \nWe'll laugh and spin beneath the mirror ball\u2019s light!\n\nVerse 2:  \nKayla's dance skills, legendary stuff,  \nWhen you pull those moves, we can't get enough.  \nYou say this year, you\u2019ll find a love so true,  \nBut knowing you, it\u2019ll be the karaoke queue!  \nHey Kayla, promise not to change,  \nYour disco heart never rearrange!\n\nChorus:  \nOh Kayla, sweet Kayla, shining light in this disco dome,  \nWhen you hit the floor, it's more than glitter, it's like you're home.  \nKayla, sweet Kayla, what a joyous sight,  \nWe'll laugh and spin beneath the mirror ball\u2019s light!\n\nBridge:  \nKayla, this year's yours to own,  \nBut let's face it, you\u2019ve already been thrown,  \nInto a year of laughter, friends so dear,  \nWe love you, Kayla, every single year!\n\nFinal Chorus:  \nOh Kayla, sweet Kayla, let the music play on high,  \nUnderneath the disco lights, you're the star of the sky.  \nKayla, sweet Kayla, dance 'til morning\u2019s light,  \nWe'll keep on laughing, feeling alright!",
+  "task_id": "175618706833409",
+  "date": "2026-12-04",
+  "caption": "Skip the card. Send a disco birthday song with their name in it \ud83c\udf89\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #birthday #birthdaysong #happybirthday #birthdaygift #disco",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "d2ea95faf58a4913a4653a0984b73d5f",
+    "scheduled_date": "2026-12-05T01:37:00+00:00",
+    "request_id": "9b64c5e4f71b420f8c649af5d711be24"
+   }
+  }
  }
 ]

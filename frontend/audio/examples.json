@@ -1,20 +1,20 @@
 [
  {
+  "name": "Elijah",
+  "label": "Christmas",
+  "audio": "/audio/elijah-christmas-song.mp3",
+  "url": "/elijah-christmas-song"
+ },
+ {
+  "name": "Kayla",
+  "label": "Disco Birthday Song",
+  "audio": "/audio/kayla-disco-birthday-song.mp3",
+  "url": "/kayla-disco-birthday-song"
+ },
+ {
   "name": "Ava",
   "label": "Space",
   "audio": "/audio/ava-space-song.mp3",
   "url": "/ava-space-song"
- },
- {
-  "name": "Zach",
-  "label": "Gospel Christmas Roast",
-  "audio": "/audio/zach-gospel-christmas-roast-song.mp3",
-  "url": "/zach-gospel-christmas-roast-song"
- },
- {
-  "name": "Lucas",
-  "label": "Christmas",
-  "audio": "/audio/lucas-christmas-song.mp3",
-  "url": "/lucas-christmas-song"
  }
 ]
