@@ -473,5 +473,29 @@
     "request_id": "afb16cb4e34e40c6a79673a5c35a45bb"
    }
   }
+ },
+ {
+  "slug": "evelyn-christmas-song",
+  "name": "Evelyn",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/evelyn-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nEvelyn woke up with a giggle and cheer,  \nSnowflakes were dancing, oh what a dear!  \nShe grabbed her warm hat and dashed out the door,  \n\u201cLet\u2019s make snow angels!\u201d she shouted with roar!  \n\nChorus:  \nEvelyn, oh Evelyn, come play in the snow!  \nTwirl and spin around, let your laughter flow!  \nEvelyn, oh Evelyn, let\u2019s sing and we\u2019ll shine,  \nA Christmas adventure, it\u2019s your time to shine!  \n\nVerse 2:  \nDown by the stream, she spotted a sleigh,  \nWith sparkly ribbons, all jolly and gay!  \nA reindeer popped out, did a silly dance,  \nEvelyn giggled and gave it a chance!  \n\nChorus:  \nEvelyn, oh Evelyn, come play in the snow!  \nTwirl and spin around, let your laughter flow!  \nEvelyn, oh Evelyn, let\u2019s sing and we\u2019ll shine,  \nA Christmas adventure, it\u2019s your time to shine!",
+  "task_id": "175798392848385",
+  "date": "2026-12-05",
+  "caption": "POV: your kid hears their own name in a song about Christmas \ud83c\udfb5\n\nToday's star: Evelyn. Want one starring your little one? Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #evelynsong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "8ec1caa12c114015a73e08735f3ed659",
+    "scheduled_date": "2026-12-05T22:37:00+00:00",
+    "request_id": "225b7c03e78f4c018cb94fc50b62c44a"
+   }
+  }
  }
 ]

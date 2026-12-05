@@ -304,5 +304,37 @@
     "request_id": "9b64c5e4f71b420f8c649af5d711be24"
    }
   }
+ },
+ {
+  "slug": "matt-jazz-christmas-roast-song",
+  "kind": "adult",
+  "name": "Matt",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Jazz Christmas Roast",
+  "line": "who starts playing Christmas music in October",
+  "genre": "jazz",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/matt-jazz-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nIt's Christmas time, that's for sure,  \nAnd here we go roasting Matt some more.  \n\nVerse 1:  \nWell, Matt's got a way, it starts by October,  \nDeckin' the halls before the leaves get sober.  \nYou're the reason the pumpkins tremble in fear,  \nWhen \"Jingle Bells\" rings way too loud, way too clear.  \nOh, Matt, you make Santa rethink his gear,  \nHe wonders if he's supposed to be here.  \n\nChorus:  \nHey, Matt, what ya doin' playing carols so soon?  \nIt's just you and the mistletoe, under a harvest moon.  \nMatt, I adore you, but let's take it slow,  \nChristmas in August, oh, you really stole the show!  \n\nVerse 2:  \nWorkin' with Matt, boy, it's such a delight,  \nHis office is lit up like daytime at night.  \nThose candy canes keep marching in line,  \nWhile we\u2019re still bakin\u2019 pies and sippin\u2019 on wine.  \nEggnog in your coffee, and tinsel on your tie,  \nMatt, simmer down, at least give Thanksgiving a try!  \n\nChorus:  \nHey, Matt, what ya doin' playing carols so soon?  \nIt's just you and the mistletoe, under a harvest moon.  \nMatt, I adore you, but let's take it slow,  \nChristmas in August, oh, you really stole the show!  \n\nBridge:  \nIt's all in good fun, this holiday jest,  \nWithout you, Matt, work wouldn't be the best.  \n\nFinal Chorus:  \nHey, Matt, what ya doin' playing carols so soon?  \nIt's just you and the mistletoe, under a harvest moon.  \nMatt, I adore you, but let's take it slow,  \nChristmas in August, oh, you really stole the show!",
+  "task_id": "175798583558145",
+  "date": "2026-12-05",
+  "caption": "Tag the coworker who starts playing Christmas music in October \ud83c\udf84\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #jazz",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "5e8de3dcb2264d9b929104b7e9409905",
+    "scheduled_date": "2026-12-06T01:37:00+00:00",
+    "request_id": "96ffd2be65e147debed596a89ce76dad"
+   }
+  }
  }
 ]
