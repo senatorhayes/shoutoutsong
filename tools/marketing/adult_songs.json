@@ -336,5 +336,37 @@
     "request_id": "96ffd2be65e147debed596a89ce76dad"
    }
   }
+ },
+ {
+  "slug": "amanda-broadway-roast-song",
+  "kind": "adult",
+  "name": "Amanda",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Broadway Roast",
+  "line": "who has never once returned a borrowed Tupperware",
+  "genre": "musical",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/amanda-broadway-roast-song.mp3",
+  "lyrics": "Intro:\nAmanda, oh Amanda, gather round, let's begin  \nTime to roast your charms, with a mischievous grin  \n\nVerse 1:\nAmanda, you're a mystery, like socks in the dryer  \nYou borrow Tupperware and it goes to retire  \nNever seen it again, like an alien abduction  \nYour kitchen's the Bermuda Triangle of plastic obstruction  \n\nChorus:\nAmanda, oh Amanda, where's my casserole lid?  \nI lent it to you, now it's vanished and hid  \nYou're the Tupperware thief, no return policy  \nAmanda, oh Amanda, you got quite the spree  \n\nVerse 2:\nYour coffee mug collection, an endless parade  \nOf office supplies that you've skillfully mislaid  \nAnd your punctuality, it's fashionably late  \nIf you say you'll be there by noon, I might see you by eight  \n\nChorus:\nAmanda, oh Amanda, your quirky ways shine  \nBorrowing my heart, but never returning mine  \nYou're our comic relief in this friendship crew  \nAmanda, oh Amanda, we wouldn't trade you  \n\nBridge:\nLate for a date, but right on time for a joke  \nYou laugh as you leave chaos in your wake of smoke  \n\nFinal Chorus:\nAmanda, oh Amanda, where's my casserole lid?  \nI lent it to you, now it's vanished and hid  \nYou're the Tupperware thief, no return policy  \nAmanda, oh Amanda, you're special to me!",
+  "task_id": "175979907710977",
+  "date": "2026-12-06",
+  "caption": "We had to. A broadway song for the friend who has never once returned a borrowed Tupperware \ud83d\ude02 Tag them \ud83d\udc47\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #broadway",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "d53b186450094deb95185da1ebbb62da",
+    "scheduled_date": "2026-12-07T01:37:00+00:00",
+    "request_id": "eca15c4681234d83b093ce8f083f6912"
+   }
+  }
  }
 ]

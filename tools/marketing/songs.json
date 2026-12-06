@@ -497,5 +497,29 @@
     "request_id": "225b7c03e78f4c018cb94fc50b62c44a"
    }
   }
+ },
+ {
+  "slug": "evelyn-princess-song",
+  "name": "Evelyn",
+  "love": "princesses",
+  "label": "Princess",
+  "page": "princess-song-for-kids",
+  "audio": "/audio/evelyn-princess-song.mp3",
+  "lyrics": "Verse 1:  \nEvelyn\u2019s crown is shining bright,  \nDancing fairies take to flight,  \nWhirling giggles, what a sight,  \nIn her kingdom, all feels right!  \n\nChorus:  \nEvelyn, oh, can you see?  \nDancing princess, wild and free!  \nEvelyn, let\u2019s sing and play,  \nIn our castle every day!  \n\nVerse 2:  \nSilly dragons, pink and blue,  \nPlaying tag with Evelyn too!  \nBouncing clouds of candy fluff,  \nIn her world, it\u2019s never tough!  \n\nChorus:  \nEvelyn, oh, can you see?  \nDancing princess, wild and free!  \nEvelyn, let\u2019s sing and play,  \nIn our castle every day!",
+  "task_id": "175979739807745",
+  "date": "2026-12-06",
+  "caption": "Know a little Evelyn? Tag their mom or dad \ud83d\udc47\n\nWe made a princess song just for them. Make one with your kid's name at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #princess #princesssong #evelynsong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "a1c93b8a138142b6a8a9ecb614372174",
+    "scheduled_date": "2026-12-06T22:37:00+00:00",
+    "request_id": "98c3083ba7054415869ffeee5fcc6b33"
+   }
+  }
  }
 ]

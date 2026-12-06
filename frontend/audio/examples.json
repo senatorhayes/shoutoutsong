@@ -1,20 +1,20 @@
 [
  {
   "name": "Evelyn",
+  "label": "Princess",
+  "audio": "/audio/evelyn-princess-song.mp3",
+  "url": "/evelyn-princess-song"
+ },
+ {
+  "name": "Amanda",
+  "label": "Broadway Roast",
+  "audio": "/audio/amanda-broadway-roast-song.mp3",
+  "url": "/amanda-broadway-roast-song"
+ },
+ {
+  "name": "Evelyn",
   "label": "Christmas",
   "audio": "/audio/evelyn-christmas-song.mp3",
   "url": "/evelyn-christmas-song"
- },
- {
-  "name": "Matt",
-  "label": "Jazz Christmas Roast",
-  "audio": "/audio/matt-jazz-christmas-roast-song.mp3",
-  "url": "/matt-jazz-christmas-roast-song"
- },
- {
-  "name": "Elijah",
-  "label": "Christmas",
-  "audio": "/audio/elijah-christmas-song.mp3",
-  "url": "/elijah-christmas-song"
  }
 ]
