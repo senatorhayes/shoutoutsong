@@ -1,20 +1,20 @@
 [
  {
+  "name": "Luna",
+  "label": "Christmas",
+  "audio": "/audio/luna-christmas-song.mp3",
+  "url": "/luna-christmas-song"
+ },
+ {
+  "name": "Danny",
+  "label": "Ska Christmas Roast",
+  "audio": "/audio/danny-ska-christmas-roast-song.mp3",
+  "url": "/danny-ska-christmas-roast-song"
+ },
+ {
   "name": "Evelyn",
   "label": "Princess",
   "audio": "/audio/evelyn-princess-song.mp3",
   "url": "/evelyn-princess-song"
- },
- {
-  "name": "Amanda",
-  "label": "Broadway Roast",
-  "audio": "/audio/amanda-broadway-roast-song.mp3",
-  "url": "/amanda-broadway-roast-song"
- },
- {
-  "name": "Evelyn",
-  "label": "Christmas",
-  "audio": "/audio/evelyn-christmas-song.mp3",
-  "url": "/evelyn-christmas-song"
  }
 ]

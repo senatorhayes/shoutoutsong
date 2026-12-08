@@ -368,5 +368,38 @@
     "request_id": "eca15c4681234d83b093ce8f083f6912"
    }
   }
+ },
+ {
+  "slug": "danny-ska-christmas-roast-song",
+  "kind": "adult",
+  "name": "Danny",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Ska Christmas Roast",
+  "line": "who wears the ugly sweater all of December",
+  "genre": "ska",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/danny-ska-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nHey Danny boy, it's gonna be bright,  \nWhen you walk in with that sweater blight!\n\nVerse 1:  \nOh Danny, you jolly office clown,  \nIn that ugly sweater, you shut this place down.  \nEvery year, December comes 'round,  \nAnd you're the tackiest king in town.  \nIt's got reindeer-dancing and a sleigh on fire,  \nSanta's winking like a midweek liar.  \nYou wear it proud like some kind of crest,  \nUnraveling threads like a questionable guest.\n\nChorus:  \nDanny, Danny, sweater so uncanny,  \nLighting up the office, like a yuletide Miami!  \nDanny, Danny, got the woolly whammy,  \nDecked out looking funky, like you robbed your granny!\n\nVerse 2:  \nOh Danny, you coffee spill champ,  \nYour desk is a graveyard for mugs and stamps.  \nBouncing off the walls like a Christmas elf,  \nWith jokes so punchy, we laugh despite ourselves.  \nYou microwave fish, much to everyone's disdain,  \nYour culinary choices are a traffic lane pain.  \nYet somehow, pal, you're our holiday hero,  \nLaughing and bungling your way down to zero.\n\nChorus:  \nDanny, Danny, sweater so uncanny,  \nBlazing through the office, like a festive hurricane-y!  \nDanny, Danny, got the woolly whammy,  \nTurning ugly chic into your yearly jammy!\n\nBridge:  \nYou're our secret Santa every day,  \nWith puns and pranks to drive the gray away.  \nDanny boy, without you, we'd be bleak,  \nWe love your quirks, even at their peak.\n\nFinal Chorus:  \nDanny, Danny, sweater so uncanny,  \nRockin\u2019 through the halls, like a Christmas banshee!  \nDanny, Danny, you light up the scene,  \nOur favorite chaos in red and green!",
+  "task_id": "176203973722113",
+  "date": "2026-12-08",
+  "caption": "A ska Christmas song for every Danny who wears the ugly sweater all of December \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #ska",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "9917276d5abd4405bf3ce1f2c5e1985c",
+    "total_platforms": 2,
+    "job_id": "286ab60c1ca94d9f8e09690d0c02e73e"
+   }
+  }
  }
 ]

@@ -521,5 +521,29 @@
     "request_id": "98c3083ba7054415869ffeee5fcc6b33"
    }
   }
+ },
+ {
+  "slug": "luna-christmas-song",
+  "name": "Luna",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/luna-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nOne little star shines bright in the night,  \nTwo fuzzy mittens keep hands warm and tight.  \nThree jolly snowmen with carrots for noses,  \nFour candy canes wrapped up in red roses.  \n\nChorus:  \nOh, Luna, Luna, let\u2019s dance in the snow!  \nCount the twinkling lights, watch them sparkle and glow!  \nOh, Luna, Luna, it's Christmas-time cheer,  \nSing with us, sing, let\u2019s spread joy far and near!  \n\nVerse 2:  \nFive little reindeer prancing so fast,  \nSix shiny ornaments, let\u2019s hang them at last.  \nSeven sweet cookies in a big, cheerful tray,  \nEight joyful carols we\u2019ll happily play.  \n\nChorus:  \nOh, Luna, Luna, let\u2019s dance in the snow!  \nCount the twinkling lights, watch them sparkle and glow!  \nOh, Luna, Luna, it's Christmas-time cheer,  \nSing with us, sing, let\u2019s spread joy far and near!",
+  "task_id": "176203795267585",
+  "date": "2026-12-08",
+  "caption": "Christmas song for Luna \ud83c\udfb6\n\nEvery kid deserves a song all about them. Type your kid's name and what they love, and hear it free. Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #lunasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "8c3ed8d788e247e184ab05814416a798",
+    "scheduled_date": "2026-12-08T22:37:00+00:00",
+    "request_id": "3716f2450a804a4bafb374ed421ccc4d"
+   }
+  }
  }
 ]
