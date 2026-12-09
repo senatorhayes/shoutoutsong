@@ -401,5 +401,37 @@
     "job_id": "286ab60c1ca94d9f8e09690d0c02e73e"
    }
   }
+ },
+ {
+  "slug": "heather-power-ballad-anniversary-song",
+  "kind": "adult",
+  "name": "Heather",
+  "occasion": "anniversary",
+  "occasion_key": "anniversary",
+  "label": "Anniversary",
+  "badge": "Power Ballad Anniversary Song",
+  "line": "10 years since our first date at a taco truck",
+  "genre": "ballad",
+  "vibe": "heartfelt",
+  "relationship": "partner",
+  "page": "anniversary-song",
+  "cta": "Make a song about your story",
+  "audio": "/audio/heather-power-ballad-anniversary-song.mp3",
+  "lyrics": "Intro:  \nTen years since tacos with you, Heather\n\nVerse 1:  \nWe met by chance on a city street,  \nA taco truck, our first retreat.  \nYou laughed at my cheesy joke,  \nAs we stood beneath the streetlight glow.  \nFrom spicy tacos to stolen glances,  \nIn your eyes, I found my chances.  \nWho'd have thought a tortilla shell  \nWould hold the start of a love so well?\n\nChorus:  \nHeather, oh Heather, love's melody we wrote,  \nIn taco truck shadows and words we spoke.  \nHeather, my heart's song, so true,  \nEvery day, I choose you.  \n\nVerse 2:  \nWe danced through dreams and heartaches too,  \nWeathered storms, but skies stayed blue.  \nYour hand in mine, we walked the line,  \nThrough the years, our hearts entwined.  \nCan't forget those sunset views,  \nHolding you close, I always knew,  \nThat love's a dance we're meant to learn,  \nWith every step, my heart you earn.\n\nChorus:  \nHeather, oh Heather, love's melody we wrote,  \nIn taco truck shadows and words we spoke.  \nHeather, my heart's song, so true,  \nEvery day, I choose you.\n\nBridge:  \nYears may pass and seasons change,  \nBut my love for you will never wane.  \nIn this dance of life, side by side,  \nWith you, my heart will always abide.\n\nFinal Chorus:  \nHeather, oh Heather, love's melody we wrote,  \nIn taco truck shadows and words we spoke.  \nHeather, my heart's song, so true,  \nEvery day, I choose you.  \nHeather, forever, I choose you.",
+  "task_id": "176363449352193",
+  "date": "2026-12-09",
+  "caption": "The anniversary gift that made them cry (the good kind) \ud83d\udc9b\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #anniversary #anniversarygift #lovesong #couplegoals #ballad",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "cfbfce4fde4c450f89fa5435b4d4bcff",
+    "scheduled_date": "2026-12-09T01:37:00+00:00",
+    "request_id": "c852f3927f254331966dfa454ba5f24a"
+   }
+  }
  }
 ]

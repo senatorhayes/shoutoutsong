@@ -545,5 +545,30 @@
     "request_id": "3716f2450a804a4bafb374ed421ccc4d"
    }
   }
+ },
+ {
+  "slug": "benjamin-christmas-song",
+  "name": "Benjamin",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/benjamin-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nBenjamin woke up with a smile so wide,  \nSnowflakes were dancing, oh what a sight!  \nHe grabbed his hat and his mittens too,  \nOff to the park for some fun to pursue!  \n\nChorus:  \nHey there, Benjamin, let\u2019s twirl and spin,  \nSinging and laughing, let the joy begin!  \nSnowman in the making, a scarf tied in,  \nHappy days are here with you, Benjamin!  \n\nVerse 2:  \nHe built a snowman with buttons bright,  \nA carrot for a nose; oh what a delight!  \nWith friends all around, they had a snowball fight,  \nChasing and cheering, oh what a night!  \n\nChorus:  \nHey there, Benjamin, let\u2019s twirl and spin,  \nSinging and laughing, let the joy begin!  \nSnowman in the making, a scarf tied in,  \nHappy days are here with you, Benjamin!",
+  "task_id": "176363285839874",
+  "date": "2026-12-09",
+  "caption": "Name + what they love = their very own song \ud83c\udfa4\n\nToday: Benjamin and Christmas. Your turn: free preview at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #benjaminsong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "a18bc26fa682475a98f11c9e0863f678",
+    "total_platforms": 2,
+    "job_id": "a7151ef6c9d24b9eb5cea3f792f84dc8"
+   }
+  }
  }
 ]
