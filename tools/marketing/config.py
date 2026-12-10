@@ -115,7 +115,10 @@ BASE_HASHTAGS = ["kidssongs", "personalizedsong", "customsong", "kidsmusic", "mo
 
 # Added to the end of every social caption, before the hashtags.
 # Platforms to skip for now (e.g. while an account is under review). Empty it to resume: set()
-PAUSED_PLATFORMS = {"instagram", "facebook"}
+PAUSED_PLATFORMS = set()
+
+# Post to these platforms only every Nth day (1 = daily). Instagram eases back in after its Dec 2026 check.
+EVERY_N_DAYS = {"instagram": 3}
 
 CAPTION_ENDING = "Comment your kid's name + what they love and we might make the next one 👇"
 
