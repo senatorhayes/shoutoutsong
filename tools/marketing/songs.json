@@ -570,5 +570,29 @@
     "job_id": "a7151ef6c9d24b9eb5cea3f792f84dc8"
    }
   }
+ },
+ {
+  "slug": "harper-shark-song",
+  "name": "Harper",
+  "love": "sharks",
+  "label": "Shark",
+  "page": "shark-song-for-kids",
+  "audio": "/audio/harper-shark-song.mp3",
+  "lyrics": "Verse 1:  \nHarper swims in the ocean bright,  \nSplashing around with all her might.  \nBubbles pop and the fish go zoom,  \nWaving to sharks in their underwater room!  \n\nChorus:  \nSplash, splash, Harper's here,  \nSwim with the sharks, give a cheer!  \nRoar, vroom, beep-boop too,  \nHarper's having fun, just me and you!  \n\nVerse 2:  \nHarper giggles and twirls with glee,  \nDancing with dolphins, just wait and see!  \nSeashells sparkle, what a sight,  \nFinding treasures in the morning light!  \n\nChorus:  \nSplash, splash, Harper's here,  \nSwim with the sharks, give a cheer!  \nRoar, vroom, beep-boop too,  \nHarper's having fun, just me and you!",
+  "task_id": "176575683493889",
+  "date": "2026-12-10",
+  "caption": "This one's for every Harper who loves sharks \ud83c\udfb6\n\nImagine your kid hearing THEIR name in a song. Make one in about a minute, link in bio.\n\nFree preview, ready in about a minute.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #sharks #sharksong #harpersong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "fd0e2d9108af479ca7d0c299844e32a3",
+    "scheduled_date": "2026-12-10T22:37:00+00:00",
+    "request_id": "febead3cce3c427cabf6f4d585c7ced6"
+   }
+  }
  }
 ]

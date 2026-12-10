@@ -433,5 +433,38 @@
     "request_id": "c852f3927f254331966dfa454ba5f24a"
    }
   }
+ },
+ {
+  "slug": "scott-broadway-christmas-roast-song",
+  "kind": "adult",
+  "name": "Scott",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Broadway Christmas Roast",
+  "line": "who 'forgot' about the Secret Santa",
+  "genre": "musical",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/scott-broadway-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nOh, Scott, what have you forgot?\n\nVerse 1:  \nScott's the guy in the office who's grin is always wide,  \nBut when it comes to remembering, oh boy, he lets it slide.  \nChristmas rolls around, and Secret Santa\u2019s got a plan,  \nBut Scott\u2019s the one who shows up with no gift in his hand!  \n\"Forgot, I did,\" he says with a shrug, so jolly,  \nBut we all know, dear Scott, it\u2019s just your usual folly.\n\nChorus:  \nOh, Scott! Scott! Keeper of the empty lot,  \nYou forgot the gift again and that\u2019s the Christmas plot.  \nScott! Scott! Master of the grand faux pas,  \nYou're the only elf who never knows the Secret Santa clause!\n\nVerse 2:  \nRemember last year\u2019s holiday party, homemade dips galore?  \nScott brings chips but forgets they should be more than before.  \nHe\u2019s got a mind like Santa\u2019s sack with a hole or two,  \nThat\u2019s why in the Secret Santa, Scott\u2019s the one we boo.  \nBut we love his jolly laugh and his can-do stamp,  \nEven if when it\u2019s time for gifts, ol\u2019 Scott\u2019s a bit of a scamp.\n\nChorus:  \nOh, Scott! Scott! Keeper of the empty lot,  \nYou forgot the gift again, and that\u2019s the Christmas plot.  \nScott! Scott! Master of the grand faux pas,  \nYou're the only elf who never knows the Secret Santa clause!\n\nBridge:  \nBut when it comes to making us laugh \u2018til we cry,  \nScott\u2019s the guy who\u2019s worth a thousand gifts, oh my!  \n\nFinal Chorus:  \nOh, Scott! Scott! Keeper of the empty lot,  \nEven without the gifts, you\u2019re the merriest of the lot.  \nScott! Scott! Master of the grand faux pas,  \nYou\u2019ll always be our favorite Christmas raffle loss!",
+  "task_id": "176575821774850",
+  "date": "2026-12-10",
+  "caption": "Tag the coworker who 'forgot' about the Secret Santa \ud83c\udf84\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #broadway",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "211b7a181b9c42279ff3b8e43ac23548",
+    "total_platforms": 2,
+    "job_id": "42758f38d3784953841b360094a424bd"
+   }
+  }
  }
 ]

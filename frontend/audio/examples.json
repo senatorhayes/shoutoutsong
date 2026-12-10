@@ -1,20 +1,20 @@
 [
  {
+  "name": "Harper",
+  "label": "Shark",
+  "audio": "/audio/harper-shark-song.mp3",
+  "url": "/harper-shark-song"
+ },
+ {
+  "name": "Scott",
+  "label": "Broadway Christmas Roast",
+  "audio": "/audio/scott-broadway-christmas-roast-song.mp3",
+  "url": "/scott-broadway-christmas-roast-song"
+ },
+ {
   "name": "Benjamin",
   "label": "Christmas",
   "audio": "/audio/benjamin-christmas-song.mp3",
   "url": "/benjamin-christmas-song"
- },
- {
-  "name": "Heather",
-  "label": "Power Ballad Anniversary Song",
-  "audio": "/audio/heather-power-ballad-anniversary-song.mp3",
-  "url": "/heather-power-ballad-anniversary-song"
- },
- {
-  "name": "Luna",
-  "label": "Christmas",
-  "audio": "/audio/luna-christmas-song.mp3",
-  "url": "/luna-christmas-song"
  }
 ]
