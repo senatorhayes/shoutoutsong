@@ -466,5 +466,38 @@
     "job_id": "42758f38d3784953841b360094a424bd"
    }
   }
+ },
+ {
+  "slug": "allison-rap-roast-song",
+  "kind": "adult",
+  "name": "Allison",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Rap Roast",
+  "line": "who orders the same thing at every restaurant",
+  "genre": "rap",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/allison-rap-roast-song.mp3",
+  "lyrics": "Intro:  \nYo, it's Allison time, let's roast this rhyme!\n\nVerse 1:  \nStep in the spot, it's Allison, now let's begin,  \nShe's the menu master, orderin' the same thing again.  \nChicken Caesar salad, like it's sacrilege,  \nEvery restaurant's got d\u00e9j\u00e0 vu from this privilege.  \nSpillin' that drink, oh, watch it fly,  \nLife of the party, but girl, watch that eye!  \nGot lists longer than her patience level,  \nBut can I add one more thing? Not on your schedule!\n\nChorus:  \nIt's Allison, Allison, queen of repetition,  \nStuck on her favorites, like a stubborn superstition.  \nAllison, Allison, watch her coming through,  \nSame old order, but hey, we love you!\n\nVerse 2:  \nSpending the evening in your natural state,  \nSnapchat filters can't replicate that fate.  \nWalks in the room, she's the Wi-Fi commando,  \nFirst question's the password, gotta have that data flow.  \nDriving those roads, no map in hand,  \nHer GPS is just a plan that never panned.  \nIn the friend group, she's the ultimate tease,  \nBut try to tell her secrets? She's a locked-box, believe!\n\nChorus:  \nIt's Allison, Allison, queen of repetition,  \nStuck on her favorites, like a stubborn superstition.  \nAllison, Allison, watch her coming through,  \nSame old order, but hey, we love you!\n\nBridge:  \nAll these quirks only add to your charm,  \nOrder on repeat, but we'll sound no alarm.  \nYou\u2019re our number one, quirks and all,  \nKeep rockin' the scene, you're our friend for the haul.\n\nFinal Chorus:  \nAllison, Allison, keep it quirky, that\u2019s your style,  \nCan't imagine life without that cheeky smile.  \nAllison, Allison, queen of repetition,  \nSame old order, but hey, we love you\u2014no competition!",
+  "task_id": "176774954745857",
+  "date": "2026-12-11",
+  "caption": "Tag the friend who orders the same thing at every restaurant \ud83d\udc47\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #rap",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "8015e0eba81b4457a3108cc60301dd34",
+    "scheduled_date": "2026-12-12T01:37:00+00:00",
+    "request_id": "e81ef0f1b7204aca914f339edca2fd4e"
+   }
+  }
  }
 ]
