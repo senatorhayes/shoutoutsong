@@ -1,20 +1,20 @@
 [
  {
+  "name": "Ella",
+  "label": "Christmas",
+  "audio": "/audio/ella-christmas-song-261212.mp3",
+  "url": "/ella-christmas-song-261212"
+ },
+ {
+  "name": "Adam",
+  "label": "Country Christmas Roast",
+  "audio": "/audio/adam-country-christmas-roast-song.mp3",
+  "url": "/adam-country-christmas-roast-song"
+ },
+ {
   "name": "Levi",
   "label": "Christmas",
   "audio": "/audio/levi-christmas-song.mp3",
   "url": "/levi-christmas-song"
- },
- {
-  "name": "Allison",
-  "label": "Rap Roast",
-  "audio": "/audio/allison-rap-roast-song.mp3",
-  "url": "/allison-rap-roast-song"
- },
- {
-  "name": "Harper",
-  "label": "Shark",
-  "audio": "/audio/harper-shark-song.mp3",
-  "url": "/harper-shark-song"
  }
 ]

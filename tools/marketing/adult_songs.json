@@ -499,5 +499,39 @@
     "request_id": "e81ef0f1b7204aca914f339edca2fd4e"
    }
   }
+ },
+ {
+  "slug": "adam-country-christmas-roast-song",
+  "kind": "adult",
+  "name": "Adam",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Country Christmas Roast",
+  "line": "who re-gifts the same candle every year",
+  "genre": "country",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/adam-country-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nIt's Christmas time, with a co-worker twist,  \nLet's sing about Adam, here's my funny little gist.\n\nVerse 1:  \nAdam's got a talent, I've gotta commend,  \nHe re-gifts the same green candle, back to send.  \nEvery year, it's wrapped up nice and neat,  \nBut you open it up, it's last year's repeat.  \nA red bow this time, oh how unique,  \nThe wax may be cracked but it\u2019s still got that streak.\n\nChorus:  \nOh Adam, you\u2019re the Christmas prank by far,  \nRe-gifting like a candle Santa stuck in his car.  \nAdam, every year you lay it down,  \nWith that re-gifted candle, lighting up the town.\n\nVerse 2:  \nNow Adam\u2019s got style, in his own quirky way,  \nHe'll tell you he\u2019s busy, yet he\u2019s out catchin\u2019 rays.  \nIn a meeting he\u2019ll nod, like he's in overdrive,  \nBut we all know inside, he just wants to survive.  \nCoffee in his hand, it\u2019s his rendezvous,  \nYet somehow it's cold before he\u2019s done drinkin' through.\n\nChorus:  \nOh Adam, you\u2019re the Christmas star we cheer,  \nWith a candle in hand, spreading Christmas fear.  \nAdam, you make this office glow and gleam,  \nLike that tired old wax, a re-gifter\u2019s dream.\n\nBridge:  \nAdam, here's a toast, you're the jester of the bunch,  \nTurning office life into a comedy brunch.  \nWe\u2019re laughing with ya, always in good fun,  \n'Cause this Christmas roast ain't done.\n\nFinal Chorus:  \nOh Adam, you\u2019re the Christmas champ we toast,  \nBurnin' bright like a candle at his re-gift host.  \nAdam, with your quirks and holiday cheer,  \nWe'll light up the season for another year!",
+  "task_id": "176955716599809",
+  "date": "2026-12-12",
+  "caption": "A country Christmas song for every Adam who re-gifts the same candle every year \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #countrymusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "b7875ec3c22748c1867089644830aba6",
+    "scheduled_date": "2026-12-13T01:37:00+00:00",
+    "request_id": "5e433b47260b47cf967b11a8eaae0423"
+   }
+  }
  }
 ]

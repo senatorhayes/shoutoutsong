@@ -619,5 +619,31 @@
     "request_id": "7af4507d80f047ff845f3aeebfef6f29"
    }
   }
+ },
+ {
+  "slug": "ella-christmas-song-261212",
+  "name": "Ella",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/ella-christmas-song-261212.mp3",
+  "lyrics": "Verse 1:  \nLook out the window, snowflakes swirl,  \nElla\u2019s giggling, give a twirl!  \nSipping hot cocoa, marshmallows float,  \nSinging with joy, in a cozy coat!  \n\nChorus:  \nElla, Ella, jingle-bop,  \nDancing in the snow, skip and hop!  \nElla, Ella, twirl around,  \nSilly snowflakes falling down!  \n\nVerse 2:  \nBuilding a snowman, big and round,  \nTop hat and buttons, what a sight found!  \nChasing the dog, he\u2019s quick and spry,  \nElla laughs loud, reaching for the sky!  \n\nChorus:  \nElla, Ella, jingle-bop,  \nDancing in the snow, skip and hop!  \nElla, Ella, twirl around,  \nSilly snowflakes falling down!",
+  "task_id": "176955555053569",
+  "date": "2026-12-12",
+  "caption": "Know a little Ella? Tag their mom or dad \ud83d\udc47\n\nWe made a Christmas song just for them. Make one with your kid's name at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #ellasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "ac5d42541e7841818b7d5d2cc2d4ba7d",
+    "scheduled_date": "2026-12-12T22:37:00+00:00",
+    "request_id": "a75ed00f5e084616a469120e08953e9d"
+   }
+  }
  }
 ]
