@@ -533,5 +533,39 @@
     "request_id": "5e433b47260b47cf967b11a8eaae0423"
    }
   }
+ },
+ {
+  "slug": "jess-pop-best-friend-song",
+  "kind": "adult",
+  "name": "Jess",
+  "occasion": "friendship",
+  "occasion_key": "bestfriend",
+  "label": "Best Friend",
+  "badge": "Pop Best Friend Song",
+  "line": "my partner in crime since 2nd grade",
+  "genre": "pop",
+  "vibe": "epic",
+  "relationship": "best friend",
+  "page": "best-friend-song",
+  "cta": "Make one for your bestie",
+  "audio": "/audio/jess-pop-best-friend-song.mp3",
+  "lyrics": "Intro:  \nWe\u2019ve been on this ride forever\n\nVerse 1:  \nSince second grade, we\u2019ve had a plan,  \nJess, my partner in crime, hand in hand.  \nFrom playground swings to late-night dreams,  \nLife\u2019s a movie, and we\u2019re the lead scenes.  \n\nChorus:  \nOh Jess, you\u2019re the melody I need,  \nThrough thick and thin, we\u2019re planted like a seed.  \nJess, you light up the darkest skies,  \nWith you, my world flies high.  \n\nVerse 2:  \nRemember that time you drove my car,  \nAnd parked it sideways near the bar?  \nYour heart\u2019s so big, your aim a little wild,  \nBut Jess, you\u2019re still my favorite child.  \n\nChorus:  \nOh Jess, you\u2019re the melody I need,  \nThrough thick and thin, we\u2019re planted like a seed.  \nJess, you light up the darkest skies,  \nWith you, my world flies high.  \n\nBridge:  \nWhen the world\u2019s a storm, and we\u2019re out at sea,  \nI know you\u2019ll be steering right next to me.  \n\nFinal Chorus:  \nOh Jess, you\u2019re the melody I need,  \nThrough thick and thin, we\u2019re planted like a seed.  \nJess, you light up the darkest skies,  \nWith you, my world flies high,  \nWith you, my world flies high.",
+  "task_id": "177126863142914",
+  "date": "2026-12-13",
+  "caption": "Tag your Jess \ud83d\udc47 A pop anthem for the best friend who's always there\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #bestfriend #bestie #friendship #giftforher #popmusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "4e63b6ce231349dd992f983157a75c9b",
+    "total_platforms": 3,
+    "job_id": "1bbb0e5e258945488a3172c68160671e"
+   }
+  }
  }
 ]
