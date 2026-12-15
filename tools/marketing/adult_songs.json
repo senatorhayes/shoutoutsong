@@ -567,5 +567,39 @@
     "job_id": "1bbb0e5e258945488a3172c68160671e"
    }
   }
+ },
+ {
+  "slug": "josh-metal-christmas-roast-song",
+  "kind": "adult",
+  "name": "Josh",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Metal Christmas Roast",
+  "line": "who eats all the cookies meant for Santa",
+  "genre": "metal",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/josh-metal-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nOhhh Josh!\n\nVerse 1:  \nThere's a man in the office who takes it too far,  \nAll the cookies left out, and he's raising the bar.  \nSanta's been eyeing him since '83,  \n'Cause Josh\u2019s got a habit, it's not sugar-free!  \nHe\u2019s the cookie monster hiding in plain sight,  \nEating gingerbread boys under the fluorescent light.  \n\nChorus:  \nJosh, oh Josh, the cookie thief of Christmas,  \nThe jolly defiler of office bliss.  \nWhen Santa's sleigh is empty, we know who to blame,  \nJosh, oh Josh, in your cookie-eating fame!\n\nVerse 2:  \nSaw him last week with crumbs on his tie,  \nSaid he\u2019s on a diet, oh what a lie!  \nEvery meeting he\u2019s munching, pocketing some,  \nGot a stash near the copier, where the cookie elves come.  \nFound a trail of sprinkles leading to his desk,  \nJosh's sweet-tooth battle is truly grotesque!  \n\nChorus:  \nJosh, oh Josh, the cookie thief of Christmas,  \nThe jolly defiler of office bliss.  \nWhen Santa's sleigh is empty, we know who to blame,  \nJosh, oh Josh, in your cookie-eating fame!\n\nBridge:  \nJosh, you're the legend of the holiday feast,  \nHo ho ho, you piece-stealing beast!  \n\nFinal Chorus:  \nJosh, oh Josh, the cookie thief of Christmas,  \nThe jolly defiler of office bliss.  \nWhen Santa's sleigh is empty, we know who to blame,  \nJosh, oh Josh, keep feeding that flame!  \nJosh, oh Josh, in your cookie-eating fame!  \nYeah, Josh!",
+  "task_id": "177531816902657",
+  "date": "2026-12-15",
+  "caption": "Tag the coworker who eats all the cookies meant for Santa \ud83c\udf84\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #metal",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "1a7bb3ec92224a5d8ab88713817c892d",
+    "scheduled_date": "2026-12-16T01:37:00+00:00",
+    "request_id": "44e01f5816334ea2838d20f70474a2a5"
+   }
+  }
  }
 ]

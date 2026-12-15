@@ -670,5 +670,31 @@
     "request_id": "afc04bca1d6d4785bb01e351ca252031"
    }
   }
+ },
+ {
+  "slug": "sofia-christmas-song",
+  "name": "Sofia",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/sofia-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nSofia's counting candy canes, one, two, three,  \nStacked up high as a red and white tree.  \nFour little snowflakes dance in the air,  \nFive happy jingle bells ringing everywhere!  \n\nChorus:  \nOh, Sofia, sing along,  \nCounting Christmas, happy song!  \nJump and twirl, let\u2019s have some fun,  \nSofia's joy is number one!  \n\nVerse 2:  \nSix little reindeer prancing so bright,  \nSeven sparkly stars lighting the night.  \nEight cozy mittens hang by the fire,  \nNine gingerbread cookies, oh, they\u2019re my desire!  \n\nChorus:  \nOh, Sofia, sing along,  \nCounting Christmas, happy song!  \nJump and twirl, let\u2019s have some fun,  \nSofia's joy is number one!",
+  "task_id": "177531640741889",
+  "date": "2026-12-15",
+  "caption": "Name + what they love = their very own song \ud83c\udfa4\n\nToday: Sofia and Christmas. Your turn: free preview at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #sofiasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "c82aa57e1d2b410a93fe10f08b4e0f85",
+    "scheduled_date": "2026-12-15T22:37:00+00:00",
+    "request_id": "c8c136f6c75c4d12bb3e3a2d16a03926"
+   }
+  }
  }
 ]
