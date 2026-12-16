@@ -635,5 +635,38 @@
     "job_id": "76e11fa4ab65427096d2507d39ca3c6d"
    }
   }
+ },
+ {
+  "slug": "greg-gospel-christmas-roast-song",
+  "kind": "adult",
+  "name": "Greg",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Gospel Christmas Roast",
+  "line": "who starts playing Christmas music in October",
+  "genre": "gospel",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/greg-gospel-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nOh, glory, glory, it's Christmas time for Greg\n\nVerse 1:  \nOh, Brother Greg, you surprise us all,  \nLike jingle bells in late fall.  \nOctober air, leaves crunch below,  \nBut Greg just starts that Christmas show.  \nDeck the halls? More like the lounge,  \nIn comes Greg, his Christmas tunes resound.  \nYou've got that tinsel in your step,  \nWhile we're just tryin' to keep things in check.\n\nChorus:  \nGreg, oh Greg, with your holiday spree,  \nStarts in October, it's a Christmas jubilee.  \nSleigh bells ring and we all just sigh,  \nYou bring the cheer, no room for \"why?\"  \nGreg, oh Greg, Lord bless your jolly soul,  \nSpreading holiday spirit, making that your goal.\n\nVerse 2:  \nGreg's got his mug, full of peppermint cheer,  \nLeaves the paper trails like Santa was here.  \n\"Earliest elf,\" we call him at work,  \nMerry meetings, emails with snowflake quirks.  \nWhile we're buried under piles of reports,  \nYou're on a sleigh ride, full throttle, no aborts.  \nIn the candy cane lane of that sales pitch,  \nWe just chuckle\u2014all hail the Christmas switch.\n\nChorus:  \nGreg, oh Greg, with your holiday spree,  \nStarts in October, it's a Christmas jubilee.  \nSleigh bells ring and we all just sigh,  \nYou bring the cheer, there's no denying.  \nGreg, oh Greg, you\u2019re our festive guide,  \nGospel joy with a humorous side.\n\nBridge:  \nOh Greg, if Christmas were a race,  \nYou'd lead the pack with Santa's grace.  \nYour joy keeps us all from falling behind,  \nA cheerful soul in the daily grind.\n\nFinal Chorus:  \nGreg, oh Greg, with your holiday spree,  \nStarts in October, it's a Christmas jubilee.  \nSleigh bells ring, and we all just sigh,  \nBringing magic to December skies.  \nGreg, oh Greg, Lord bless your jolly soul,  \nOur Christmas champion, making spirits whole.",
+  "task_id": "177795491758081",
+  "date": "2026-12-16",
+  "caption": "A gospel Christmas song for every Greg who starts playing Christmas music in October \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #gospel",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "e8d190eec97d4afb89cdb60b00b40ce7",
+    "scheduled_date": "2026-12-17T01:37:00+00:00",
+    "request_id": "5e53dcd79c0b4efd83c3c9a62a9039f6"
+   }
+  }
  }
 ]
