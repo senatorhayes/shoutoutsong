@@ -696,5 +696,31 @@
     "request_id": "c8c136f6c75c4d12bb3e3a2d16a03926"
    }
   }
+ },
+ {
+  "slug": "jack-christmas-song",
+  "name": "Jack",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/jack-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nJack wakes up, it\u2019s Christmas morn,  \nSnowflakes dance like a soft little song.  \nOne big tree with lights shining bright,  \nTwo orange socks that feel just right!  \n\nChorus:  \nOh, Jack, Jack, jingle and cheer,  \nCounting up the fun, Christmas is here!  \nThree shiny gifts wrapped up in bows,  \nFour happy giggles, that's how it goes!  \n\nVerse 2:  \nFive gingerbread cookies, oh what a treat,  \nSix twinkling stars that light up the street.  \nSeven red carols sung out loud,  \nEight joyful friends all gathered around!  \n\nChorus:  \nOh, Jack, Jack, jingle and cheer,  \nCounting up the fun, Christmas is here!  \nThree shiny gifts wrapped up in bows,  \nFour happy giggles, that's how it goes!",
+  "task_id": "177775711420417",
+  "date": "2026-12-16",
+  "caption": "This one's for every Jack who loves Christmas \ud83c\udfb6\n\nImagine your kid hearing THEIR name in a song. Make one in about a minute, link in bio.\n\nFree preview, ready in about a minute.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #jacksong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "81f613b460674fffaec8b28f8b2ed41a",
+    "total_platforms": 3,
+    "job_id": "f4592ddf87394d2cb3b9877d2e20d4b4"
+   }
+  }
  }
 ]

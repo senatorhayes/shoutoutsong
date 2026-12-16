@@ -1,20 +1,20 @@
 [
  {
+  "name": "Jack",
+  "label": "Christmas",
+  "audio": "/audio/jack-christmas-song.mp3",
+  "url": "/jack-christmas-song"
+ },
+ {
+  "name": "Rachel",
+  "label": "Punk Roast",
+  "audio": "/audio/rachel-punk-roast-song.mp3",
+  "url": "/rachel-punk-roast-song"
+ },
+ {
   "name": "Sofia",
   "label": "Christmas",
   "audio": "/audio/sofia-christmas-song.mp3",
   "url": "/sofia-christmas-song"
- },
- {
-  "name": "Josh",
-  "label": "Metal Christmas Roast",
-  "audio": "/audio/josh-metal-christmas-roast-song.mp3",
-  "url": "/josh-metal-christmas-roast-song"
- },
- {
-  "name": "Ella",
-  "label": "Ballet",
-  "audio": "/audio/ella-ballet-song.mp3",
-  "url": "/ella-ballet-song"
  }
 ]

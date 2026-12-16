@@ -601,5 +601,39 @@
     "request_id": "44e01f5816334ea2838d20f70474a2a5"
    }
   }
+ },
+ {
+  "slug": "rachel-punk-roast-song",
+  "kind": "adult",
+  "name": "Rachel",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Punk Roast",
+  "line": "who has 37 browser tabs open right now",
+  "genre": "punk",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/rachel-punk-roast-song.mp3",
+  "lyrics": "Intro:  \nRachel, you punk queen, caffeinated fiend!\n\nVerse 1:  \nHey Rachel, where's your mind? Oh, it's in tab 29,  \nYou got 37 open like you run a research shrine.  \nAlways on the hunt for some new trivia gold,  \nYou\u2019d open one more tab, but your browser said \"Whoa!\"\n\nChorus:  \nRachel! How do you keep it all, you unruly sage?  \nRachel! Lookin' like a multi-tasking page.  \nRachel! You'd freeze a PC like a cold hard stare,  \nRachel! People wonder what the hell is going on in there!\n\nVerse 2:  \nYou order black coffee like it\u2019s your last stand,  \nThen hit the thrift store, always grabbing with both hands.  \nWith outfits so unique, you put runway to shame,  \nBut somehow you leave with a spoon and board game.\n\nChorus:  \nRachel! How do you keep it all, you unruly sage?  \nRachel! Lookin' like a multi-tasking page.  \nRachel! You'd freeze a PC like a cold hard stare,  \nRachel! People wonder what the hell is going on in there!\n\nBridge:  \nDon't change a bit, though your habits are wild,  \nYou're the chaos in order, punk rock styled!\n\nFinal Chorus:  \nRachel! How do you keep it all, you unruly sage?  \nRachel! Lookin' like a multi-tasking page.  \nRachel! You'd freeze a PC like a cold hard stare,  \nRachel! People wonder what the hell is going on in there!  \nRachel! Oh Rachel, you're a punk rock affair!",
+  "task_id": "177775877160961",
+  "date": "2026-12-16",
+  "caption": "A punk roast for every Rachel who has 37 browser tabs open right now \ud83c\udfa4\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #punkrock",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "0e562450e96e445eb232d29a2811497c",
+    "total_platforms": 3,
+    "job_id": "76e11fa4ab65427096d2507d39ca3c6d"
+   }
+  }
  }
 ]
