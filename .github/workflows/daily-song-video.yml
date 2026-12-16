@@ -70,7 +70,7 @@ jobs:
       - name: Install tools
         timeout-minutes: 10
         run: |
-          sudo apt-get update -qq
+          sudo rm -f /etc/apt/sources.list.d/microsoft*; sudo apt-get update -qq || true
           sudo apt-get install -y -qq ffmpeg
           pip install -q pillow requests
 
