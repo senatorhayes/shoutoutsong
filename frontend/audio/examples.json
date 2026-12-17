@@ -1,20 +1,20 @@
 [
  {
+  "name": "Ezra",
+  "label": "Christmas",
+  "audio": "/audio/ezra-christmas-song.mp3",
+  "url": "/ezra-christmas-song"
+ },
+ {
+  "name": "Amy",
+  "label": "Country Retirement Song",
+  "audio": "/audio/amy-country-retirement-song.mp3",
+  "url": "/amy-country-retirement-song"
+ },
+ {
   "name": "Jack",
   "label": "Christmas",
   "audio": "/audio/jack-christmas-song.mp3",
   "url": "/jack-christmas-song"
- },
- {
-  "name": "Scarlett",
-  "label": "Train",
-  "audio": "/audio/scarlett-train-song.mp3",
-  "url": "/scarlett-train-song"
- },
- {
-  "name": "Rachel",
-  "label": "Punk Roast",
-  "audio": "/audio/rachel-punk-roast-song.mp3",
-  "url": "/rachel-punk-roast-song"
  }
 ]

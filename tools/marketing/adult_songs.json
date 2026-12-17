@@ -668,5 +668,38 @@
     "request_id": "5e53dcd79c0b4efd83c3c9a62a9039f6"
    }
   }
+ },
+ {
+  "slug": "amy-country-retirement-song",
+  "kind": "adult",
+  "name": "Amy",
+  "occasion": "retirement",
+  "occasion_key": "retirement",
+  "label": "Retirement",
+  "badge": "Country Retirement Song",
+  "line": "finally free from the 8am meeting",
+  "genre": "country",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "retirement-song",
+  "cta": "Make a send-off song",
+  "audio": "/audio/amy-country-retirement-song.mp3",
+  "lyrics": "Intro:  \nWell, Amy's leavin', time to say goodbye,  \nNo more 8 a.m. meetin's to make her sigh.  \n\nVerse 1:  \nThere she goes, our dear old pal Amy,  \nAlways runnin' late with her coffee so steamy.  \nShe\u2019d bring the whole team doughnuts, jelly-filled,  \nBut never had a pen, her absence always thrilled.  \nWhen she spoke, we could all count on her tales,  \n'Bout her mama's old cat or those garage sales.  \n\nChorus:  \nOh, Amy, you're finally free,  \nFrom awkward pauses and old PCs.  \nNo more noddin' off in Zoom,  \nNo more early mornin' gloom.  \nAmy, you're finally free!  \n\nVerse 2:  \nAt the office potluck, she\u2019d sneak in a pie,  \n\u201cWe won't mention my casserole,\u201d she'd slyly lie.  \nAnd every Friday, with boots up on her desk,  \nShe\u2019d daydream of that Florida sunset rest.  \nHer laugh echoed louder than a country bar fight,  \nAnd her shirt, tighter than a new pair of tights.  \n\nChorus:  \nOh, Amy, you're finally free,  \nFrom the copier jams and mystery keys.  \nNo more long, corporate calls,  \nNo more hallway \"howdy, y'all\u2019s.\"  \nAmy, you're finally free!  \n\nBridge:  \nWe\u2019ll miss your quirks and late-nite emails,  \nAnd watchin' the boss turn pale.  \n\nFinal Chorus:  \nOh, Amy, you're finally free,  \nOff to live life more fancy-free.  \nNo more spreadsheets, no more fuss,  \nRaise a toast and ride that bus!  \nAmy, you're finally free!  \nYeah, Amy, you're finally free!",
+  "task_id": "177951423528961",
+  "date": "2026-12-17",
+  "caption": "The retirement send-off the whole office sang along to \ud83c\udf89\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #retirement #retirementparty #officelife #coworker #countrymusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "6165858ec00647f98dcff547b04e84a9",
+    "scheduled_date": "2026-12-18T01:37:00+00:00",
+    "request_id": "d152abd30ed148b29f6c2e653c1c67e6"
+   }
+  }
  }
 ]

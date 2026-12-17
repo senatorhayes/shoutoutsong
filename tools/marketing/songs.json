@@ -747,5 +747,30 @@
     "request_id": "5a4acf4125ed406c92864fe6a588ccd4"
    }
   }
+ },
+ {
+  "slug": "ezra-christmas-song",
+  "name": "Ezra",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/ezra-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nEzra woke up, what a bright day!  \nSnowflakes dancing, come out and play!  \nWith a red hat and boots laced tight,  \nHe\u2019s off on an adventure, oh what a sight!  \n\nChorus:  \nEzra, Ezra, dashing through the snow,  \nLaughing and spinning, watch him go, go, go!  \nEzra, Ezra, twirling all around,  \nJoyful little feet make the snowflakes sound!  \n\nVerse 2:  \nBuilding a snowman, round and wide,  \nWith a carrot nose and a scarf tied high.  \nA friendly squirrel hops by with a cheer,  \n\u201cJoin us for cocoa, come on over here!\u201d  \n\nChorus:  \nEzra, Ezra, dashing through the snow,  \nLaughing and spinning, watch him go, go, go!  \nEzra, Ezra, twirling all around,  \nJoyful little feet make the snowflakes sound!",
+  "task_id": "177951242977281",
+  "date": "2026-12-17",
+  "caption": "Know a little Ezra? Tag their mom or dad \ud83d\udc47\n\nWe made a Christmas song just for them. Make one with your kid's name at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #ezrasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "0ce7e886951e4c479e00af840dd54758",
+    "scheduled_date": "2026-12-17T22:37:00+00:00",
+    "request_id": "d319a73cf08e44bdb771fcb67365c6ad"
+   }
+  }
  }
 ]
