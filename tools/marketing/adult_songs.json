@@ -701,5 +701,39 @@
     "request_id": "d152abd30ed148b29f6c2e653c1c67e6"
    }
   }
+ },
+ {
+  "slug": "jake-jazz-christmas-roast-song",
+  "kind": "adult",
+  "name": "Jake",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Jazz Christmas Roast",
+  "line": "who wears the ugly sweater all of December",
+  "genre": "jazz",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/jake-jazz-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nOh, Jake, you're the legend of office lore,  \n\nVerse 1:  \nHe struts in every morning, like it's a festive parade,  \nWith a sweater so garish, it can never fade.  \nReindeer, Santa, jingle bells\u2014a tapestry so bright,  \nIt could guide a sleigh team through the darkest winter night!  \nYour desk is a forest of knick-knacks and snacks,  \nCoffee-stained mug from that year we don\u2019t track.  \nAnd oh, those meetings, Jake, you do adore,  \nNodding off faster than the office bore.  \n\nChorus:  \nJake, Jake, King of the Ugly Sweater Glow,  \nEach stitch a story, each reindeer a show.  \nOh, Jake, Jake, the holidays' crowning jest,  \nWith a laugh so hearty, you're the office fest!\n\nVerse 2:  \nYou\u2019ve got a gift for puns that no one quite gets,  \nDelivered with a grin, no regrets!  \nYour aim at Secret Santa is famously errant,  \nThoughtful gifts\u2014on a clearance sale apparent.  \nLeave it to you to lead the holiday cheer,  \nWith eggnog so spiked, it brings a tear.  \nOh, Jake, the punchlines land like snow,  \nLight and fluffy, but we sink low.  \n\nChorus:  \nJake, Jake, where\u2019d you find that sweater stash?  \nA thrift shop runway, a Christmas clash.  \nOh, Jake, Jake, in red and green delight,  \nYou light up the room, even when you're outta sight!\n\nBridge:  \nSo here\u2019s to you, Jake, with your festive flair,  \nIn our merry band, you\u2019re the head with flair.  \n\nFinal Chorus:  \nJake, Jake, yeah, you know we adore,  \nThe festive foolery you bring through the door.  \nOh, Jake, Jake, cheers to your merry spree,  \nYou\u2019re our holiday spirit, from sea to shining sea!",
+  "task_id": "178130293686273",
+  "date": "2026-12-18",
+  "caption": "Tag the coworker who wears the ugly sweater all of December \ud83c\udf84\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #jazz",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "91930a2562584666990d26272b91d50a",
+    "scheduled_date": "2026-12-19T01:37:00+00:00",
+    "request_id": "a1c9e057547f43c2bd0d21051ebbda08"
+   }
+  }
  }
 ]

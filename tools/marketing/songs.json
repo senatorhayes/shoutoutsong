@@ -772,5 +772,31 @@
     "request_id": "d319a73cf08e44bdb771fcb67365c6ad"
    }
   }
+ },
+ {
+  "slug": "mila-christmas-song",
+  "name": "Mila",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/mila-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nLook at the snowflakes, dancing down low,  \nMila's on tiptoes, twirling in a glow.  \nSilly little snowmen, laughing all around,  \nMila's having snow fun, hopping on the ground!  \n\nChorus:  \nJingle-jangle, Mila!  \nFrosty-froodle, yay!  \nMerry-merry, Mila!  \nLet\u2019s sing and play today!  \n\nVerse 2:  \nCandy cane giggles, sweet as can be,  \nMila\u2019s eyes are sparkling, oh so joyfully!  \nSugarplum fairies, spinning in a whirl,  \nMila\u2019s happy twirl makes her giggle and swirl!  \n\nChorus:  \nJingle-jangle, Mila!  \nFrosty-froodle, yay!  \nMerry-merry, Mila!  \nLet\u2019s sing and play today!",
+  "task_id": "178130086002689",
+  "date": "2026-12-18",
+  "caption": "Christmas song for Mila \ud83c\udfb6\n\nEvery kid deserves a song all about them. Type your kid's name and what they love, and hear it free. Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #milasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "fa2418c56a014818a580047ffc0081e4",
+    "scheduled_date": "2026-12-18T22:37:00+00:00",
+    "request_id": "a1da28f680044fcf9c881f9dd37280b5"
+   }
+  }
  }
 ]

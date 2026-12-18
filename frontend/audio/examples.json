@@ -1,20 +1,20 @@
 [
  {
+  "name": "Mila",
+  "label": "Christmas",
+  "audio": "/audio/mila-christmas-song.mp3",
+  "url": "/mila-christmas-song"
+ },
+ {
+  "name": "Jake",
+  "label": "Jazz Christmas Roast",
+  "audio": "/audio/jake-jazz-christmas-roast-song.mp3",
+  "url": "/jake-jazz-christmas-roast-song"
+ },
+ {
   "name": "Ezra",
   "label": "Christmas",
   "audio": "/audio/ezra-christmas-song.mp3",
   "url": "/ezra-christmas-song"
- },
- {
-  "name": "Amy",
-  "label": "Country Retirement Song",
-  "audio": "/audio/amy-country-retirement-song.mp3",
-  "url": "/amy-country-retirement-song"
- },
- {
-  "name": "Jack",
-  "label": "Christmas",
-  "audio": "/audio/jack-christmas-song.mp3",
-  "url": "/jack-christmas-song"
  }
 ]
