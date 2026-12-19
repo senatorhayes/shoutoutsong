@@ -735,5 +735,38 @@
     "request_id": "a1c9e057547f43c2bd0d21051ebbda08"
    }
   }
+ },
+ {
+  "slug": "courtney-sea-shanty-roast-song",
+  "kind": "adult",
+  "name": "Courtney",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Sea Shanty Roast",
+  "line": "who thinks one jog makes them a marathon runner",
+  "genre": "seashanty",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/courtney-sea-shanty-roast-song.mp3",
+  "lyrics": "Intro:  \nOh, gather 'round, ye salty crew,  \nFor tales of Courtney with much ado!\n\nVerse 1:  \nCourtney ran a mile last night,  \nDeclared she\u2019s set for marathon flight,  \nCalls herself a champion, tried and true,  \nBut needs a nap halfway through.  \nLoves to boast with utmost glee,  \n'Til she\u2019s huffin\u2019 like a steamboat at sea!\n\nChorus:  \nHeave-ho, Courtney, the legend grows,  \nOf half-past runs and sailor's woes!  \nHoist the sails and swab the deck,  \nCourtney's pride keeps runnin\u2019 unchecked!\n\nVerse 2:  \nCourtney's got quirks, oh yes indeed,  \nLikes her coffee strong, but tastes like seaweed.  \nShe\u2019ll tell a pun o\u2019er a tankard of ale,  \nTill all hands groan, \"We'll set her to sail!\"  \nIn trivia night, she\u2019s a scholarly lass,  \nThough her answers oft miss the mark by a mast!\n\nChorus:  \nHeave-ho, Courtney, the legend grows,  \nOf half-past runs and sailor's woes!  \nHoist the sails and swab the deck,  \nCourtney's pride keeps runnin\u2019 unchecked!\n\nBridge:  \nCourtney, oh Courtney, captain of jest,  \nWe mock with love, for we know you\u2019re the best.  \nIn this grand crew, you're the star of the sea,  \nA friend like you is rare as can be!\n\nFinal Chorus:  \nHeave-ho, Courtney, the legend grows,  \nOf half-past runs and sailor's woes!  \nHoist the sails and swab the deck,  \nCourtney's pride keeps runnin\u2019 unchecked!  \nHeave-ho, mates, and give a shout,  \nTo Courtney, the legend, without a doubt!",
+  "task_id": "178307735748609",
+  "date": "2026-12-19",
+  "caption": "We had to. A sea shanty song for the friend who thinks one jog makes them a marathon runner \ud83d\ude02 Tag them \ud83d\udc47\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #seashanty",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "c4deb3583e37402ea18dc203cf525758",
+    "scheduled_date": "2026-12-20T01:37:00+00:00",
+    "request_id": "e0969cf110784635a3009a87b01bad2a"
+   }
+  }
  }
 ]

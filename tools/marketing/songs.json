@@ -798,5 +798,30 @@
     "request_id": "a1da28f680044fcf9c881f9dd37280b5"
    }
   }
+ },
+ {
+  "slug": "leo-puppy-song",
+  "name": "Leo",
+  "love": "puppies and doggies",
+  "label": "Puppy",
+  "page": "puppy-song-for-kids",
+  "audio": "/audio/leo-puppy-song.mp3",
+  "lyrics": "Verse 1:  \nLeo saw a puppy wagging its tail,  \nRunning through the grass, it left a little trail.  \n\u201cCome and play!\u201d Leo gave a cheer,  \nThe puppy barked, \"I\u2019m so glad you\u2019re here!\"\n\nChorus:  \nOh, Leo and the puppy, what a fun day!  \nChasing little butterflies, hip-hip-hooray!  \nLeo and the puppy, both jump and run,  \nLaughing in the sunshine, oh what fun!\n\nVerse 2:  \nThey found a puddle, splashed with glee,  \nThe puppy jumped high, as happy as can be.  \nLeo slipped and fell, with a giggle and a frown,  \nThe puppy licked his face, \"Let\u2019s get off the ground!\"\n\nChorus:  \nOh, Leo and the puppy, what a fun day!  \nChasing little butterflies, hip-hip-hooray!  \nLeo and the puppy, both jump and run,  \nLaughing in the sunshine, oh what fun!",
+  "task_id": "178307565944834",
+  "date": "2026-12-19",
+  "caption": "Name + what they love = their very own song \ud83c\udfa4\n\nToday: Leo and puppies and doggies. Your turn: free preview at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #puppies #puppylove #doggies #leosong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "b0135dea47fd4881a4448bd400c969a7",
+    "scheduled_date": "2026-12-19T22:37:00+00:00",
+    "request_id": "c79d5ee40b304223ab50934e651237da"
+   }
+  }
  }
 ]

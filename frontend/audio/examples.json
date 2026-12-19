@@ -1,20 +1,20 @@
 [
  {
+  "name": "Leo",
+  "label": "Puppy",
+  "audio": "/audio/leo-puppy-song.mp3",
+  "url": "/leo-puppy-song"
+ },
+ {
+  "name": "Courtney",
+  "label": "Sea Shanty Roast",
+  "audio": "/audio/courtney-sea-shanty-roast-song.mp3",
+  "url": "/courtney-sea-shanty-roast-song"
+ },
+ {
   "name": "Mila",
   "label": "Christmas",
   "audio": "/audio/mila-christmas-song.mp3",
   "url": "/mila-christmas-song"
- },
- {
-  "name": "Jake",
-  "label": "Jazz Christmas Roast",
-  "audio": "/audio/jake-jazz-christmas-roast-song.mp3",
-  "url": "/jake-jazz-christmas-roast-song"
- },
- {
-  "name": "Ezra",
-  "label": "Christmas",
-  "audio": "/audio/ezra-christmas-song.mp3",
-  "url": "/ezra-christmas-song"
  }
 ]
