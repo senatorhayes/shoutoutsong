@@ -823,5 +823,30 @@
     "request_id": "c79d5ee40b304223ab50934e651237da"
    }
   }
+ },
+ {
+  "slug": "aria-christmas-song",
+  "name": "Aria",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/aria-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nAria woke up with a twinkle in her eye,  \nSnowflakes were dancing, falling from the sky!  \nShe put on her boots with a wiggle and a cheer,  \n\u201cLet\u2019s go on an adventure, Christmas time is here!\u201d  \n\nChorus:  \nOh, Aria, Aria, snowflakes all around!  \nBuilding happy snowmen, laughing in the sound!  \nOh, Aria, Aria, come and sing along,  \nWith jingle bells and giggles, we\u2019ll make merry all day long!  \n\nVerse 2:  \nIn the frosty forest, Aria found a tree,  \nDecked with colorful lights, as bright as can be!  \nWith a sprinkle of magic, they danced in delight,  \nSinging songs of Christmas under twinkling lights!  \n\nChorus:  \nOh, Aria, Aria, snowflakes all around!  \nBuilding happy snowmen, laughing in the sound!  \nOh, Aria, Aria, come and sing along,  \nWith jingle bells and giggles, we\u2019ll make merry all day long!",
+  "task_id": "178489835847681",
+  "date": "2026-12-20",
+  "caption": "This one's for every Aria who loves Christmas \ud83c\udfb6\n\nImagine your kid hearing THEIR name in a song. Make one in about a minute, link in bio.\n\nFree preview, ready in about a minute.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #ariasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "a97c640755e844519b131064b41f2f64",
+    "scheduled_date": "2026-12-20T22:37:00+00:00",
+    "request_id": "ab3f31c7fb444cd2bdfeb5cd28cd0231"
+   }
+  }
  }
 ]

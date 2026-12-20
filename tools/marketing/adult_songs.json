@@ -768,5 +768,38 @@
     "request_id": "e0969cf110784635a3009a87b01bad2a"
    }
   }
+ },
+ {
+  "slug": "chris-ska-christmas-roast-song",
+  "kind": "adult",
+  "name": "Chris",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Ska Christmas Roast",
+  "line": "who 'forgot' about the Secret Santa",
+  "genre": "ska",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/chris-ska-christmas-roast-song.mp3",
+  "lyrics": "Intro:\nHey, Chris, this one's for you!\n\nVerse 1:\nChris, you\u2019re the guy who brings coffee to a boil,  \nWith spreadsheets that could twist and coil.  \nBut come Secret Santa, oh what a twist,  \nYou 'forgot' to bring a gift, or did you just dismiss?  \nYou claim you're busy when deadlines loom,  \nYet your desk's a mess, it needs a broom!\n\nChorus:\nOh, Chris, Chris, how'd you miss, miss, miss?  \nThe office swap's not optional bliss!  \nChris, Chris, take this diss, diss, diss,  \nYou're a rockin' worker, but Secret Santa\u2019s amiss!\n\nVerse 2:\nChris, every Monday, you're barely alive,  \nRiding to work with coffee high-fives.  \nLate to meetings with tales of a bus,  \nBut we've all seen your Netflix fuss!  \nYour jokes keep us laughing down the hall,  \nBut calendars seem to make you stall.\n\nChorus:\nOh, Chris, Chris, how'd you miss, miss, miss?  \nThe office fun's an aim you'll never miss!  \nChris, Chris, take this diss, diss, diss,  \nYour charm\u2019s undeniable, but you're a procrastination whiz!\n\nBridge:\nChris, our late-night office jester,  \nSkip the gift, you're our festive tester!\n\nFinal Chorus:\nOh, Chris, Chris, how'd you miss, miss, miss?  \nNext year don\u2019t play Cupid, with a Christmas twist!  \nChris, Chris, take this diss, diss, diss,  \n\u2018Cause you\u2019re our favorite coworker, but Secret Santa takes the piss!",
+  "task_id": "178490007748610",
+  "date": "2026-12-20",
+  "caption": "A ska Christmas song for every Chris who 'forgot' about the Secret Santa \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #ska",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "d538ae7b6fae4512be82ed30a1238e05",
+    "scheduled_date": "2026-12-21T01:37:00+00:00",
+    "request_id": "2d50da2925a041d5b256c650942e08c2"
+   }
+  }
  }
 ]
