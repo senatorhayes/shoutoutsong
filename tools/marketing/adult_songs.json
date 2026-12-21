@@ -801,5 +801,39 @@
     "request_id": "2d50da2925a041d5b256c650942e08c2"
    }
   }
+ },
+ {
+  "slug": "lauren-pop-graduation-song",
+  "kind": "adult",
+  "name": "Lauren",
+  "occasion": "graduation",
+  "occasion_key": "graduation",
+  "label": "Graduation",
+  "badge": "Pop Graduation Song",
+  "line": "who survived finals on cold pizza",
+  "genre": "pop",
+  "vibe": "epic",
+  "relationship": "friend",
+  "page": "graduation-song",
+  "cta": "Make a song for your grad",
+  "audio": "/audio/lauren-pop-graduation-song.mp3",
+  "lyrics": "Intro:  \nLauren, you did it, look how far you\u2019ve come  \n\nVerse 1:  \nYears of late-night study sessions, on a pizza-fueled mission  \nBorrowed notes and caffeine highs, dreaming big with tired eyes  \nGot through finals on cold pizza, now the future\u2019s here to meet ya  \nFrom cramming in the library to the world, you\u2019re flying free  \n\nChorus:  \nLauren, you\u2019re a star, shining bright where you are  \nLauren, take a bow, the world is calling now  \nWith every little dream you held tight  \nYou\u2019re ready to take that flight  \nLauren, you are unstoppable!  \n\nVerse 2:  \nRemember mornings running late, with mismatched socks and no debate  \nThe little sleep and big red eyes, you laughed and said, \"It\u2019s no surprise\"  \nNow we\u2019re here at graduation, ready for a celebration  \nFrom study marathons to breakouts, you can handle any stakes now  \n\nChorus:  \nLauren, you\u2019re a star, shining bright where you are  \nLauren, take a bow, the world is calling now  \nWith every little dream you held tight  \nYou\u2019re ready to take that flight  \nLauren, you are unstoppable!\n\nBridge:  \nFrom cold pizza nights to the limelight  \nYou\u2019ve got the spark to ignite your own highlight  \n\nFinal Chorus:  \nLauren, you\u2019re a star, keep reaching far  \nLauren, take a bow, this moment is now  \nWith every little dream you held tight  \nSpread your wings and take that flight  \nLauren, you are unstoppable!",
+  "task_id": "178700549095425",
+  "date": "2026-12-21",
+  "caption": "Congrats, Lauren! \ud83c\udf93 A pop anthem for the grad who survived finals on cold pizza\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #graduation #classof2027 #graduationgift #proudparent #popmusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "f6d770b081f644259422d4b83aa70f27",
+    "scheduled_date": "2026-12-22T01:37:00+00:00",
+    "request_id": "5b6b97c0c05b43789dff61ce0838303f"
+   }
+  }
  }
 ]

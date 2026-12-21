@@ -1,20 +1,20 @@
 [
  {
+  "name": "Hudson",
+  "label": "Christmas",
+  "audio": "/audio/hudson-christmas-song-261221.mp3",
+  "url": "/hudson-christmas-song-261221"
+ },
+ {
+  "name": "Lauren",
+  "label": "Pop Graduation Song",
+  "audio": "/audio/lauren-pop-graduation-song.mp3",
+  "url": "/lauren-pop-graduation-song"
+ },
+ {
   "name": "Aria",
   "label": "Christmas",
   "audio": "/audio/aria-christmas-song.mp3",
   "url": "/aria-christmas-song"
- },
- {
-  "name": "Chris",
-  "label": "Ska Christmas Roast",
-  "audio": "/audio/chris-ska-christmas-roast-song.mp3",
-  "url": "/chris-ska-christmas-roast-song"
- },
- {
-  "name": "Leo",
-  "label": "Puppy",
-  "audio": "/audio/leo-puppy-song.mp3",
-  "url": "/leo-puppy-song"
  }
 ]
