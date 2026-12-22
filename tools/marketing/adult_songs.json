@@ -835,5 +835,38 @@
     "request_id": "5b6b97c0c05b43789dff61ce0838303f"
    }
   }
+ },
+ {
+  "slug": "steve-broadway-christmas-roast-song",
+  "kind": "adult",
+  "name": "Steve",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Broadway Christmas Roast",
+  "line": "who re-gifts the same candle every year",
+  "genre": "musical",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/steve-broadway-christmas-roast-song.mp3",
+  "lyrics": "Verse 1:  \nOh, Steve, our office jester, what a sight to see,  \nEvery year you re-gift, like it's some mystery,   \nThat same old candle, making its rounds again,  \nWe should name it \"Steve's Flame,\" a gift-giving legend.\n\nChorus:  \nOh, Steve, Steve, Santa's hefty heir,  \nWith a brand-new candle but it's last year's flair,  \nSteve, Steve, the re-gifter of cheer,  \nPass the wax wonder, merry Christmas, dear!\n\nVerse 2:  \nRemember last year, wrapped with no disguise,  \nYou gave it back to Janet, surprise, surprise!  \nShe laughed so hard, almost spilled her eggnog,  \nThat waxen relic, more traveled than a travel blog.\n\nChorus:  \nOh, Steve, Steve, our seasonal clown,  \nRe-gifting king with a candle crown,  \nSteve, Steve, your legend is clear,  \nMay your holidays sparkle, even sans new gear!\n\nBridge:  \nDeck the halls with laughter loud,  \nAs Steve takes another bow,  \nNext year, same time, same place,  \nSteve, with the candle embrace!\n\nFinal Chorus:  \nOh, Steve, Steve, our festive delight,  \nRe-gifting tradition in candlelight,  \nSteve, Steve, the jester sincere,  \nHere's to you, and that candle, dear!",
+  "task_id": "178868419952643",
+  "date": "2026-12-22",
+  "caption": "Tag the coworker who re-gifts the same candle every year \ud83c\udf84\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #broadway",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "928f4473619844afbd45986f490c21fa",
+    "scheduled_date": "2026-12-23T01:37:00+00:00",
+    "request_id": "8f8b41169f8f4d2781193ab84730219f"
+   }
+  }
  }
 ]

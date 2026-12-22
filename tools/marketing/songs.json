@@ -874,5 +874,30 @@
     "request_id": "634bbfcad58e413fa986a2239d10251e"
    }
   }
+ },
+ {
+  "slug": "owen-superhero-song",
+  "name": "Owen",
+  "love": "superheroes",
+  "label": "Superhero",
+  "page": "superhero-song-for-kids",
+  "audio": "/audio/owen-superhero-song.mp3",
+  "lyrics": "Verse 1:  \nOwen woke up, bright and strong,  \nPut on his cape, \"I won't be long!\"  \nOff to the park, where the fun is free,  \nHe\u2019s a superhero, just wait and see!  \n\nChorus:  \nOwen the brave, zooming through the air,  \nWith a VROOM and a ROAR, he\u2019s everywhere!  \nOwen the bold, saving the day,  \nJoin in the fun, let\u2019s all shout hooray!  \n\nVerse 2:  \nHe found a lost puppy, wagging its tail,  \nWith a hop and a skip, he followed its trail.  \nTogether they raced, through the trees they flew,  \nLaughing and playing, like heroes do!  \n\nChorus:  \nOwen the brave, zooming through the air,  \nWith a VROOM and a ROAR, he\u2019s everywhere!  \nOwen the bold, saving the day,  \nJoin in the fun, let\u2019s all shout hooray!",
+  "task_id": "178868266991617",
+  "date": "2026-12-22",
+  "caption": "Know a little Owen? Tag their mom or dad \ud83d\udc47\n\nWe made a superhero song just for them. Make one with your kid's name at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #superhero #superherokids #owensong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "81c1888ac3e4413f91f919afb76d0dbd",
+    "scheduled_date": "2026-12-22T22:37:00+00:00",
+    "request_id": "822a11f16ac0412a92d2beb69ec19052"
+   }
+  }
  }
 ]

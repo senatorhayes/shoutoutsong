@@ -1,20 +1,20 @@
 [
  {
+  "name": "Owen",
+  "label": "Superhero",
+  "audio": "/audio/owen-superhero-song.mp3",
+  "url": "/owen-superhero-song"
+ },
+ {
+  "name": "Steve",
+  "label": "Broadway Christmas Roast",
+  "audio": "/audio/steve-broadway-christmas-roast-song.mp3",
+  "url": "/steve-broadway-christmas-roast-song"
+ },
+ {
   "name": "Hudson",
   "label": "Christmas",
   "audio": "/audio/hudson-christmas-song-261221.mp3",
   "url": "/hudson-christmas-song-261221"
- },
- {
-  "name": "Lauren",
-  "label": "Pop Graduation Song",
-  "audio": "/audio/lauren-pop-graduation-song.mp3",
-  "url": "/lauren-pop-graduation-song"
- },
- {
-  "name": "Aria",
-  "label": "Christmas",
-  "audio": "/audio/aria-christmas-song.mp3",
-  "url": "/aria-christmas-song"
  }
 ]
