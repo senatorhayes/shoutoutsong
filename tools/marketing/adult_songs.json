@@ -868,5 +868,39 @@
     "request_id": "8f8b41169f8f4d2781193ab84730219f"
    }
   }
+ },
+ {
+  "slug": "stephanie-mariachi-roast-song",
+  "kind": "adult",
+  "name": "Stephanie",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Mariachi Roast",
+  "line": "who never knows where their keys are",
+  "genre": "mariachi",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/stephanie-mariachi-roast-song.mp3",
+  "lyrics": "Intro:  \nAy, Stephanie! Where'd you put your keys?\n\nVerse 1:  \nOh, Stephanie, my dear, how do you lose so much stuff?  \nKeys go missing at breakfast, lunchtime, and brunch.  \nYour purse is a Bermuda Triangle, it seems,  \nFinding your car keys is the stuff of dreams!  \n\nChorus:  \nOh, Stephanie, where did your keys go?  \nThey're lost like last night\u2019s mariachi show.  \nSearching with fury, the situation's bleak,  \nStep into your life\u2019s hide and seek!  \n\nVerse 2:  \nRemember the time we were late to the parade,  \n'Cause your phone and your glasses had gone astray?  \nYour bag's a mystery, a puzzling sight,  \nEven Houdini couldn't uncover that plight.\n\nChorus:  \nOh, Stephanie, where did your keys go?  \nThey're lost like last night\u2019s mariachi show.  \nA treasure hunt daily, it\u2019s your special feat,  \nTracking your keys is life on repeat!  \n\nBridge:  \nKeys on the table, on the floor, in the door,  \nEvery place but the one you checked before!  \n\nFinal Chorus:  \nOh, Stephanie, where did your keys go?  \nLike a cactus in snow, no way to know.  \nA map and compass couldn\u2019t break the streak,  \nForever in search, like each day\u2019s technique!  \n\nOutro:  \nAy, Stephanie! Keep those keys locked, por favor!",
+  "task_id": "179228029157377",
+  "date": "2026-12-24",
+  "caption": "Tag the friend who never knows where their keys are \ud83d\udc47\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #mariachi",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "e24702ed1a3d4d39a16f4d1dd0ae7efe",
+    "scheduled_date": "2026-12-25T01:37:00+00:00",
+    "request_id": "c5eef4229d574e5fba66198a48e0959f"
+   }
+  }
  }
 ]

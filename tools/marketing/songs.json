@@ -899,5 +899,31 @@
     "request_id": "822a11f16ac0412a92d2beb69ec19052"
    }
   }
+ },
+ {
+  "slug": "owen-christmas-song",
+  "name": "Owen",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/owen-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nOwen's building snowmen, round and tall,  \nWith a carrot nose and a scarf that\u2019s small.  \nHe\u2019s laughing with the snowflakes, dancing all around,  \nSinging jingle bells, oh, what a joyful sound!  \n\nChorus:  \nOwen, Owen, Christmas cheer,  \nSnowflakes falling, fun is here!  \nOwen, Owen, join the song,  \nSinging happy all day long!  \n\nVerse 2:  \nOwen found a cookie, oh so sweet,  \nSprinkled with some icing, such a tasty treat!  \nHe sets up little reindeer, prancing in a line,  \nWaving at the twinkly lights that shimmer and shine!  \n\nChorus:  \nOwen, Owen, Christmas cheer,  \nSnowflakes falling, fun is here!  \nOwen, Owen, join the song,  \nSinging happy all day long!",
+  "task_id": "179227876130817",
+  "date": "2026-12-24",
+  "caption": "Christmas song for Owen \ud83c\udfb6\n\nEvery kid deserves a song all about them. Type your kid's name and what they love, and hear it free. Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #owensong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "eea15edcb26947e3b9933d9121b5d11c",
+    "scheduled_date": "2026-12-24T22:37:00+00:00",
+    "request_id": "27f394c8eb314bc09716d0fe075db2be"
+   }
+  }
  }
 ]

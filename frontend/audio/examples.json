@@ -1,20 +1,20 @@
 [
  {
   "name": "Owen",
+  "label": "Christmas",
+  "audio": "/audio/owen-christmas-song.mp3",
+  "url": "/owen-christmas-song"
+ },
+ {
+  "name": "Stephanie",
+  "label": "Mariachi Roast",
+  "audio": "/audio/stephanie-mariachi-roast-song.mp3",
+  "url": "/stephanie-mariachi-roast-song"
+ },
+ {
+  "name": "Owen",
   "label": "Superhero",
   "audio": "/audio/owen-superhero-song.mp3",
   "url": "/owen-superhero-song"
- },
- {
-  "name": "Steve",
-  "label": "Broadway Christmas Roast",
-  "audio": "/audio/steve-broadway-christmas-roast-song.mp3",
-  "url": "/steve-broadway-christmas-roast-song"
- },
- {
-  "name": "Hudson",
-  "label": "Christmas",
-  "audio": "/audio/hudson-christmas-song-261221.mp3",
-  "url": "/hudson-christmas-song-261221"
  }
 ]
