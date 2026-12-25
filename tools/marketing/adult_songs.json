@@ -902,5 +902,38 @@
     "request_id": "c5eef4229d574e5fba66198a48e0959f"
    }
   }
+ },
+ {
+  "slug": "eric-country-christmas-roast-song",
+  "kind": "adult",
+  "name": "Eric",
+  "occasion": "Christmas",
+  "occasion_key": "christmas",
+  "label": "Christmas Roast",
+  "badge": "Country Christmas Roast",
+  "line": "who eats all the cookies meant for Santa",
+  "genre": "country",
+  "vibe": "silly",
+  "relationship": "coworker",
+  "page": "song-gifts",
+  "cta": "Make a holiday song for anyone",
+  "audio": "/audio/eric-country-christmas-roast-song.mp3",
+  "lyrics": "Intro:  \nWell, it\u2019s Christmas in the office, y\u2019all, let's have a little fun...\n\nVerse 1:  \nThere's a guy named Eric, eats the cookies like a pro,  \nMeant for Santa Claus, but those cookies never show.  \nWhile we're workin\u2019 late, doin\u2019 what we must,  \nEric's in the break room, turnin' sugar into dust.  \n\nChorus:  \nHey Eric, slow down, leave some crumbs behind,  \nThose reindeer ain't gonna fly on just milk and your kind.  \nIt's Christmas time, but Eric's hungry ghost,  \nSwear he's the cookie monster, now ain't that quite the boast?\n\nVerse 2:  \nHe\u2019s got a radar, locked on sweets like a hound,  \nIf there's a batch bakin', you know who\u2019s around.  \nGot crumbs in his pocket, frosting on his tie,  \nEric, you're a legend, but man, you gotta try!  \n\nChorus:  \nHey Eric, slow down, Santa's got a list,  \nYou ain't no elf, but you eat like you\u2019ve been missed.  \nIt\u2019s all in good fun, but let those cookies be,  \nOr Santa will be writing you some dietary decree.\n\nBridge:  \nEric, buddy, we love how you chew,  \nBut save a bite for Rudy and the Christmas crew.\n\nFinal Chorus:  \nHey Eric, slow down, let Santa have a chance,  \nIt's hard to play Saint Nick with cookie crumbs in your pants.  \nWe tease you with love, no doubt, that's the toast,  \nYou're the heart of this team, but, man, you eat the most!\n\nOutro:  \nSo here's to Eric, king of holiday delight,  \nMay your cookie jar be full, every Christmas night.",
+  "task_id": "179407560114178",
+  "date": "2026-12-25",
+  "caption": "A country Christmas song for every Eric who eats all the cookies meant for Santa \ud83c\udf85\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #christmas #christmassong #secretsanta #christmasgift #countrymusic",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "16adf2cd64df48d9b4b8afb2d646764b",
+    "scheduled_date": "2026-12-26T01:37:00+00:00",
+    "request_id": "4396e3a72c754fa8af508a4863e31817"
+   }
+  }
  }
 ]

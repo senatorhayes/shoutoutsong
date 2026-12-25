@@ -1,20 +1,20 @@
 [
  {
+  "name": "Chloe",
+  "label": "Christmas",
+  "audio": "/audio/chloe-christmas-song.mp3",
+  "url": "/chloe-christmas-song"
+ },
+ {
+  "name": "Eric",
+  "label": "Country Christmas Roast",
+  "audio": "/audio/eric-country-christmas-roast-song.mp3",
+  "url": "/eric-country-christmas-roast-song"
+ },
+ {
   "name": "Owen",
   "label": "Christmas",
   "audio": "/audio/owen-christmas-song.mp3",
   "url": "/owen-christmas-song"
- },
- {
-  "name": "Stephanie",
-  "label": "Mariachi Roast",
-  "audio": "/audio/stephanie-mariachi-roast-song.mp3",
-  "url": "/stephanie-mariachi-roast-song"
- },
- {
-  "name": "Owen",
-  "label": "Superhero",
-  "audio": "/audio/owen-superhero-song.mp3",
-  "url": "/owen-superhero-song"
  }
 ]

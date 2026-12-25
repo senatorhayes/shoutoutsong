@@ -925,5 +925,30 @@
     "request_id": "27f394c8eb314bc09716d0fe075db2be"
    }
   }
+ },
+ {
+  "slug": "chloe-christmas-song",
+  "name": "Chloe",
+  "love": "Christmas",
+  "label": "Christmas",
+  "page": "christmas-song-for-kids",
+  "audio": "/audio/chloe-christmas-song.mp3",
+  "lyrics": "Verse 1:  \nOne little snowman dances in the snow,  \nTwo bright red mittens, oh, how they glow!  \nThree little jingle bells, ringing here and there,  \nFour twinkling lights are shining everywhere!  \n\nChorus:  \nChloe, Chloe, counting by the tree,  \nChristmas magic waiting just for you and me!  \nChloe, Chloe, let the fun begin,  \nOne, two, three\u2014now let the laughter spin!  \n\nVerse 2:  \nFive cozy stockings hung by the fire,  \nSix tiny reindeer, oh, they never tire!  \nSeven candy canes, sweet and fun to eat,  \nEight cheerful carolers with songs so sweet!  \n\nChorus:  \nChloe, Chloe, counting by the tree,  \nChristmas magic waiting just for you and me!  \nChloe, Chloe, let the fun begin,  \nOne, two, three\u2014now let the laughter spin!",
+  "task_id": "179407406759937",
+  "date": "2026-12-25",
+  "caption": "Name + what they love = their very own song \ud83c\udfa4\n\nToday: Chloe and Christmas. Your turn: free preview at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #christmas #christmassong #santa #chloesong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "f59a8743042c4376b2084b771cbf788a",
+    "scheduled_date": "2026-12-25T22:37:00+00:00",
+    "request_id": "6fd862b4c7d347ee879787ba9201f2c0"
+   }
+  }
  }
 ]
