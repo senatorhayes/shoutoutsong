@@ -950,5 +950,30 @@
     "request_id": "6fd862b4c7d347ee879787ba9201f2c0"
    }
   }
+ },
+ {
+  "slug": "asher-horse-song",
+  "name": "Asher",
+  "love": "horses",
+  "label": "Horse",
+  "page": "horse-song-for-kids",
+  "audio": "/audio/asher-horse-song.mp3",
+  "lyrics": "Verse 1:  \nAsher rides a horse so bold,  \nWith a mane of shiny gold!  \nClip-clop, clip-clop, down the lane,  \n\u201cHey there, Asher! Feel the rain?\u201d  \n\nChorus:  \nAsher, Asher, gallop away!  \nThrough the fields, we laugh and play!  \nHorses trot and jump so high,  \nAsher's here, let's touch the sky!  \n\nVerse 2:  \nSpots and stripes all around,  \nHorses munching on the ground!  \nNeigh-neigh here, and neigh-neigh there,  \nAsher\u2019s smile is everywhere!  \n\nChorus:  \nAsher, Asher, gallop away!  \nThrough the fields, we laugh and play!  \nHorses trot and jump so high,  \nAsher's here, let's touch the sky!",
+  "task_id": "179579545190401",
+  "date": "2026-12-26",
+  "caption": "This one's for every Asher who loves horses \ud83c\udfb6\n\nImagine your kid hearing THEIR name in a song. Make one in about a minute, link in bio.\n\nFree preview, ready in about a minute.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #horses #ponylove #ashersong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "48f733e7fa04442d8bb5678335af58b4",
+    "scheduled_date": "2026-12-26T22:37:00+00:00",
+    "request_id": "51fee92444d54dd3b6698212780bacd6"
+   }
+  }
  }
 ]

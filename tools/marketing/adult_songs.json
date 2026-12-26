@@ -935,5 +935,38 @@
     "request_id": "4396e3a72c754fa8af508a4863e31817"
    }
   }
+ },
+ {
+  "slug": "erin-disco-roast-song",
+  "kind": "adult",
+  "name": "Erin",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Disco Roast",
+  "line": "who starts every story with 'so, long story short'",
+  "genre": "disco",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/erin-disco-roast-song.mp3",
+  "lyrics": "Intro:  \nGet ready, it's time to groove, we're diving in for a disco move!\n\nVerse 1:  \nErin walks in, all eyes turn,  \nWith those stories for which we yearn.  \nShe starts with, \"So, long story short,\"  \nBrace yourself, it's a verbal sport.  \nShe's got more tangents than a disco ball,  \nSpin your head, make you lose it all!  \nWhen Erin talks, you better sit tight,  \nGonna be here long past the night.\n\nChorus:  \nErin, Erin, lady of the yarn,  \nWhere's your end to this disco charm?  \nErin, Erin, queen of the story,  \nRainbow of tales in disco glory!\n\nVerse 2:  \nErin's dancing to her own beat,  \nWith moves smoother than her story's feat.  \nLate-night chats and random facts,  \nLike a disco light with never-ending tracks.  \nShe's eclectic, unpredictable too,  \nCan change the subject like a dance floor view!  \nIn this disco, she's the shining star,  \nWith stories that never go too far.\n\nChorus:  \nErin, Erin, storyteller supreme,  \nGroove through life, living the dream!  \nErin, Erin, dancing through the night,  \nWith tales spinning in the disco light!\n\nBridge:  \nSo, long story short, she never stops,  \nDancing through loops and verbal hops!  \n\nFinal Chorus:  \nErin, Erin, lady of the yarn,  \nWhere's your end to this disco charm?  \nErin, Erin, queen of the story,  \nRainbow of tales in disco glory!  \nErin, Erin, friend we adore,  \nSpin those tales forevermore!",
+  "task_id": "179579673116674",
+  "date": "2026-12-26",
+  "caption": "A disco roast for every Erin who starts every story with 'so, long story short' \ud83c\udfa4\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #disco",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "e8a5c33214074990825019735beb9441",
+    "scheduled_date": "2026-12-27T01:37:00+00:00",
+    "request_id": "931eec35b5b1492f984783f93b43ea90"
+   }
+  }
  }
 ]

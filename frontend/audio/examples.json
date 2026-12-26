@@ -1,20 +1,20 @@
 [
  {
+  "name": "Asher",
+  "label": "Horse",
+  "audio": "/audio/asher-horse-song.mp3",
+  "url": "/asher-horse-song"
+ },
+ {
+  "name": "Erin",
+  "label": "Disco Roast",
+  "audio": "/audio/erin-disco-roast-song.mp3",
+  "url": "/erin-disco-roast-song"
+ },
+ {
   "name": "Chloe",
   "label": "Christmas",
   "audio": "/audio/chloe-christmas-song.mp3",
   "url": "/chloe-christmas-song"
- },
- {
-  "name": "Eric",
-  "label": "Country Christmas Roast",
-  "audio": "/audio/eric-country-christmas-roast-song.mp3",
-  "url": "/eric-country-christmas-roast-song"
- },
- {
-  "name": "Owen",
-  "label": "Christmas",
-  "audio": "/audio/owen-christmas-song.mp3",
-  "url": "/owen-christmas-song"
  }
 ]
