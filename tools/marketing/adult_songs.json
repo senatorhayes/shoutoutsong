@@ -968,5 +968,39 @@
     "request_id": "931eec35b5b1492f984783f93b43ea90"
    }
   }
+ },
+ {
+  "slug": "ben-gospel-roast-song",
+  "kind": "adult",
+  "name": "Ben",
+  "occasion": "roast",
+  "occasion_key": "roast",
+  "label": "Roast",
+  "badge": "Gospel Roast",
+  "line": "who keeps a drawer full of mystery cables",
+  "genre": "gospel",
+  "vibe": "silly",
+  "relationship": "friend",
+  "page": "roast-song",
+  "cta": "Roast YOUR friend in a song",
+  "audio": "/audio/ben-gospel-roast-song.mp3",
+  "lyrics": "Intro:  \nMm, we're here to roast, hallelujah!\n\nVerse 1:  \nOh, Brother Ben, you got a way with style,  \nWith that drawer full of cables, it's a mystery pile.  \nYou say they'll come in handy someday,  \nBut we're prayin' for clarity, hey hey hey!  \n\nChorus:  \nOh, Ben, sweet Ben, can I get an \"Amen\"?  \nYou're the king of confusion, again and again.  \nWith your spaghetti of wires, and heavenly attire,  \nBen, sweet Ben, Lord help us, Amen!  \n\nVerse 2:  \nWhen it comes to your cooking, bless your soul,  \nYour pasta's like those cables\u2014you lose control.  \nBut you serve it with love, so we'll just pretend,  \nThat al dente's a suggestion, from our noodle friend!  \n\nChorus:  \nOh, Ben, sweet Ben, can I get an \"Amen\"?  \nYour talents are many, mess-ups a trend.  \nYou got a heart made of gold, but a brain that needs mendin',  \nBen, sweet Ben, Lord help us, Amen!  \n\nBridge:  \nNow don't get me wrong, you're a friend like no other,  \nJust remember those cables ain't gonna be your savior, brother.  \n\nFinal Chorus:  \nOh, Ben, sweet Ben, can I get an \"Amen\"?  \nYou're a glorious mess, and we'll say it again.  \nWith your tangled-up life, and your bright shining grin,  \nBen, sweet Ben, hallelujah, Amen!",
+  "task_id": "179763469746177",
+  "date": "2026-12-27",
+  "caption": "We had to. A gospel song for the friend who keeps a drawer full of mystery cables \ud83d\ude02 Tag them \ud83d\udc47\n\nMake one for anyone in about a minute. Free preview at ShoutOutSong.com (link in bio)\n\n#customsong #personalizedgift #funnygift #shoutoutsong #roast #roastsong #funnysong #bestfriend #giftidea #gospel",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "176c2221abb0419b96261675f9fc9401",
+    "scheduled_date": "2026-12-28T01:37:00+00:00",
+    "request_id": "7ab30c97472049f280fbf453fd062c59"
+   }
+  }
  }
 ]

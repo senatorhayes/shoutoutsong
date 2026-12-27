@@ -1,20 +1,20 @@
 [
  {
+  "name": "Layla",
+  "label": "New Year",
+  "audio": "/audio/layla-new-year-song.mp3",
+  "url": "/layla-new-year-song"
+ },
+ {
+  "name": "Ben",
+  "label": "Gospel Roast",
+  "audio": "/audio/ben-gospel-roast-song.mp3",
+  "url": "/ben-gospel-roast-song"
+ },
+ {
   "name": "Asher",
   "label": "Horse",
   "audio": "/audio/asher-horse-song.mp3",
   "url": "/asher-horse-song"
- },
- {
-  "name": "Erin",
-  "label": "Disco Roast",
-  "audio": "/audio/erin-disco-roast-song.mp3",
-  "url": "/erin-disco-roast-song"
- },
- {
-  "name": "Chloe",
-  "label": "Christmas",
-  "audio": "/audio/chloe-christmas-song.mp3",
-  "url": "/chloe-christmas-song"
  }
 ]

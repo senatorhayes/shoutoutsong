@@ -975,5 +975,31 @@
     "request_id": "51fee92444d54dd3b6698212780bacd6"
    }
   }
+ },
+ {
+  "slug": "layla-new-year-song",
+  "name": "Layla",
+  "love": "New Year's Eve",
+  "label": "New Year",
+  "page": "song-with-your-childs-name",
+  "audio": "/audio/layla-new-year-song.mp3",
+  "lyrics": "Verse 1:  \nThe clock is ticking, can you hear?  \nLayla\u2019s dancing, full of cheer!  \nBubbles popping, splashy fun,  \nCounting down to a brand new one!  \n\nChorus:  \nLayla, Layla, let's all cheer!  \nRoar and vroom, the New Year\u2019s here!  \nBeep-boop, splash, and tap your feet,  \nLayla's party can't be beat!  \n\nVerse 2:  \nLook outside, the stars are bright,  \nFireworks twinkle, oh what a sight!  \nConfetti falling, colors fly,  \nLayla's smiling, reaching high!  \n\nChorus:  \nLayla, Layla, let's all cheer!  \nRoar and vroom, the New Year\u2019s here!  \nBeep-boop, splash, and tap your feet,  \nLayla's party can't be beat!",
+  "task_id": "179763362856961",
+  "date": "2026-12-27",
+  "caption": "POV: your kid hears their own name in a song about New Year's Eve \ud83c\udfb5\n\nToday's star: Layla. Want one starring your little one? Link in bio.\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #newyear #happynewyear #laylasong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "job_id": "7a795d4dfe314cbab5d29394853a079a",
+    "scheduled_date": "2026-12-27T22:37:00+00:00",
+    "request_id": "15ec95ec856b4aab9caae265cdc5b8f2"
+   }
+  }
  }
 ]
