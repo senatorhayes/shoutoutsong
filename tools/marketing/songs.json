@@ -1001,5 +1001,31 @@
     "request_id": "15ec95ec856b4aab9caae265cdc5b8f2"
    }
   }
+ },
+ {
+  "slug": "grayson-new-year-song",
+  "name": "Grayson",
+  "love": "New Year's Eve",
+  "label": "New Year",
+  "page": "song-with-your-childs-name",
+  "audio": "/audio/grayson-new-year-song.mp3",
+  "lyrics": "Verse 1:  \nGrayson sees the stars so bright,  \nDancing in the chilly night,  \nWith a twirl, he spins around,  \nLaughing while the world goes sound!  \n\nChorus:  \nRoar, vroom, splash, beep-boop!  \nGrayson\u2019s ready for the loop!  \nClap your hands and stomp your feet,  \nNew Year's fun can\u2019t be beat!  \n\nVerse 2:  \nBalloons pop and streamers fly,  \nGrayson waves and says, \"Oh my!\"  \nWith a wink and a silly cheer,  \n\"Happy New Year! Let's all be here!\"  \n\nChorus:  \nRoar, vroom, splash, beep-boop!  \nGrayson\u2019s ready for the loop!  \nClap your hands and stomp your feet,  \nNew Year's fun can\u2019t be beat!",
+  "task_id": "179981613268993",
+  "date": "2026-12-28",
+  "caption": "Know a little Grayson? Tag their mom or dad \ud83d\udc47\n\nWe made a New Year song just for them. Make one with your kid's name at ShoutOutSong.com (link in bio).\n\nComment your kid's name + what they love and we might make the next one \ud83d\udc47\n\n#kidssongs #personalizedsong #customsong #kidsmusic #momlife #parenting #newyear #happynewyear #graysonsong",
+  "posted": {
+   "platforms": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "response": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "168131bfa8404fb0a27883bec758602e",
+    "total_platforms": 3,
+    "job_id": "aa0b05fd1b50430193e503523ff6e9c0"
+   }
+  }
  }
 ]

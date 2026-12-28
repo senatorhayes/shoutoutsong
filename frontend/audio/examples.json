@@ -1,5 +1,11 @@
 [
  {
+  "name": "Grayson",
+  "label": "New Year",
+  "audio": "/audio/grayson-new-year-song.mp3",
+  "url": "/grayson-new-year-song"
+ },
+ {
   "name": "Layla",
   "label": "New Year",
   "audio": "/audio/layla-new-year-song.mp3",
@@ -10,11 +16,5 @@
   "label": "Gospel Roast",
   "audio": "/audio/ben-gospel-roast-song.mp3",
   "url": "/ben-gospel-roast-song"
- },
- {
-  "name": "Asher",
-  "label": "Horse",
-  "audio": "/audio/asher-horse-song.mp3",
-  "url": "/asher-horse-song"
  }
 ]
